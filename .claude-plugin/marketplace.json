@@ -1,0 +1,18 @@
+{
+  "name": "cloudcat-skills",
+  "description": "Agent skills by CloudcatSu",
+  "owner": {
+    "name": "CloudcatSu"
+  },
+  "plugins": [
+    {
+      "name": "apple-music-playlist",
+      "description": "Find missing songs, add them to an Apple Music playlist, and sort it by release date",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/apple-music-playlist"
+      ]
+    }
+  ]
+}
