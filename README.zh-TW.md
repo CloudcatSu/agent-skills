@@ -1,6 +1,10 @@
 # agent-skills
 
-[English](README.md)
+<p>
+  <a href="README.zh-TW.md"><img src="https://flagcdn.com/24x18/tw.png" width="24" height="18" alt="Taiwan"> <b>繁體中文</b></a> &nbsp;·&nbsp;
+  <a href="README.md"><img src="https://flagcdn.com/24x18/us.png" width="24" height="18" alt="United States"> English</a> &nbsp;·&nbsp;
+  <a href="README.ja.md"><img src="https://flagcdn.com/24x18/jp.png" width="24" height="18" alt="Japan"> 日本語</a>
+</p>
 
 給 AI agent 用的 skill，採用開放的 `SKILL.md` 格式。
 
