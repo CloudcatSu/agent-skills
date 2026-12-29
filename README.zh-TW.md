@@ -7,6 +7,7 @@
 | Skill | 用途 |
 |---|---|
 | [apple-music-playlist](skills/apple-music-playlist/) | 找出某位歌手、某款遊戲或某部作品的所有音樂，把 Apple Music 歌單缺的歌補齊，再另建一張依發行日排序的歌單 |
+| [simready-assets](skills/simready-assets/) | 用中文或英文搜尋 NVIDIA 約 3,300 個免費 3D 模型，只下載你選的那個，並轉成 GLB、FBX、OBJ、STL 或 USDZ |
 
 ## 安裝
 
@@ -15,6 +16,7 @@
 ```
 /plugin marketplace add CloudcatSu/agent-skills
 /plugin install apple-music-playlist@cloudcat-skills
+/plugin install simready-assets@cloudcat-skills
 ```
 
 **其他 agent 或手動安裝：** 把 `skills/` 裡的 skill 資料夾，複製到你的 agent 放 skill 的位置。Claude Code 是 `~/.claude/skills/`。
@@ -35,6 +37,21 @@
 - 這不是 Apple 的產品。加歌是靠操作 Apple Music 網頁，Apple 改版後可能會失效。
 - 速度是刻意放慢的，因為操作太快會被 Apple 擋下來。
 - 排序會另建一張新歌單，不會更動原本的。
+
+## simready-assets
+
+**需要準備**
+
+- Python 3.9 以上
+- 要轉檔：[Blender](https://www.blender.org/download/) 4.2 以上（Mac 可用 `brew install --cask blender` 安裝）。沒有 Blender 也能搜尋，並下載原始的 USD 檔。
+
+**使用前請知道**
+
+- 模型來自 [NVIDIA SimReady Assets](https://huggingface.co/datasets/nvidia/simready-assets)，授權是 CC-BY-4.0：任何專案都能用，商用也可以，但要標註出處是 NVIDIA。
+- 整個資料集約 500 GB，所以一次只下載一個模型，並跳過縮圖和重複的貼圖。
+- 清單（`data/catalog.csv`）有英文和繁體中文名稱，以及中英文別名，搜「保桿」或「bumper」都找得到。
+- 轉出來的是靜態模型。物理和關節設定只保留在原始 USD 檔裡。
+- 這不是 NVIDIA 的產品。
 
 ## 授權
 
