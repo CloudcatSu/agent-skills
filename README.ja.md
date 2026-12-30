@@ -56,6 +56,7 @@ AI エージェント向けのスキル集です。オープンな `SKILL.md` �
 - カタログ（`data/catalog.csv`）には英語と繁体字中国語の名前と別名があります。日本語の名前はまだないため、英語で検索してください（「wrench」「traffic cone」など）。
 - 変換したファイルは動かない静的なモデルです。物理演算やジョイントの設定は元の USD にだけ残ります。
 - NVIDIA の製品ではありません。
+- NVIDIA がモデルを追加したときのカタログの更新方法は [maintenance/simready-assets](maintenance/simready-assets/)（英語）にあります。
 
 ## ライセンス
 

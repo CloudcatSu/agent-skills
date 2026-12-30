@@ -1,0 +1,1578 @@
+stem	name_zh	aliases
+Xray_machine_HVgenerator	X光機高壓產生器	X-ray generator; 放射設備; 醫療設備
+Xray_machine_XrayArmRack	X光機懸臂架	X-ray arm; X光支架; 醫療設備
+Xray_machine_buckyStand	X光胸部攝影架	bucky stand; 胸腔攝影架; 醫療設備
+Xray_machine_buckyTable	X光攝影檢查床	bucky table; X光床; 醫療設備
+accessory_eyeglasses	眼鏡	glasses; spectacles; 鏡框
+airSystem_air_filter	空氣濾清器	air cleaner; 空濾; 引擎濾網
+airSystem_air_filter_box	空氣濾清器外殼	air box; 空濾盒; 進氣箱
+airSystem_compressor	空氣壓縮機	compressor; 空壓機; 冷氣壓縮機
+appliance_charcoalStove_taiwanese	台式炭爐	charcoal stove; 烤爐; 火爐; 傳統爐具
+appliance_dishDryer_vintage	復古烘碗機	dish dryer; 烘碗機; 碗櫃
+appliance_dishwasher	洗碗機	dishwasher; 洗碗器
+appliance_extractor	抽油煙機	range hood; extractor fan; 排油煙機
+appliance_extractor_aged	舊抽油煙機	range hood; 排油煙機; 老舊
+appliance_fan_vintage	復古電風扇	electric fan; 電扇; 風扇
+appliance_gasStove_table	桌上型瓦斯爐	gas stove; 瓦斯爐; 爐台
+appliance_gasTank_painted	瓦斯桶	gas cylinder; LPG tank; 瓦斯鋼瓶
+appliance_handDryer_automatic	自動烘手機	hand dryer; 乾手機
+appliance_kettle_electric	電熱水壺	electric kettle; 快煮壺; 熱水壺
+appliance_microwave	微波爐	microwave oven; 微波
+appliance_oven_stove_combo	烤箱爐台組合	oven range; cooker; 烤箱; 爐具
+appliance_phone_wallOld	復古壁掛電話	wall phone; telephone; 電話
+appliance_powerGenerator_taiwanese	台式發電機	generator; 發電機
+appliance_radio_old	復古收音機	radio; 收音機
+appliance_refrigerator	冰箱	fridge; refrigerator; 電冰箱
+appliance_refrigerator_twoDoor	雙門冰箱	fridge; two-door refrigerator; 電冰箱
+appliance_riceCooker_old	舊電鍋	rice cooker; 電子鍋; 大同電鍋
+appliance_riceCooker_traditional	傳統電鍋	rice cooker; 大同電鍋; 電子鍋
+appliance_scale_vintage	復古秤	scale; weighing scale; 磅秤; 秤
+appliance_stoveHood	抽油煙機罩	range hood; 排油煙機; 油煙罩
+appliance_toaster	烤麵包機	toaster; 吐司機
+appliance_tvCabinet_vintage	復古電視櫃	TV cabinet; 電視; 老電視
+automotive_warningTriangle_folding	折疊式三角警示牌	warning triangle; 三角架; 故障標誌
+automotive_warningTriangle_freestanding	立式三角警示牌	warning triangle; 三角架; 故障標誌
+automotive_wheelChock	輪擋	wheel chock; 車輪止滑器; 輪檔
+bandage_medical	醫用繃帶	bandage; 紗布; 包紮
+barrier_fence_metal	金屬圍欄	metal fence; 柵欄; 護欄
+barrier_gate_safety	安全閘門	safety gate; 安全門; 柵門
+barrier_gate_safetyDock	碼頭安全閘門	dock gate; 裝卸區閘門; 安全門
+barrier_wall_plastic_orange	橘色塑膠圍欄	plastic barrier; 水馬; 施工圍欄
+bed_hospital_standard	病床	hospital bed; 醫療床; 護理床
+bedding	寢具	bedding; 棉被; 床組
+bin_waste	垃圾桶	waste bin; trash can; 廢棄物桶
+blinds_window_2m_closed	百葉窗 2米（關）	window blinds; 窗簾; 百葉簾
+blinds_window_2m_open	百葉窗 2米（開）	window blinds; 窗簾; 百葉簾
+blinds_window_4m_closed	百葉窗 4米（關）	window blinds; 窗簾; 百葉簾
+blinds_window_4m_open	百葉窗 4米（開）	window blinds; 窗簾; 百葉簾
+bodyPart_boot_lid	後車廂蓋	trunk lid; boot lid; 尾門; 車身零件
+bodyPart_bumper_front	前保險桿	front bumper; 保桿; 車身零件
+bodyPart_bumper_rear	後保險桿	rear bumper; 保桿; 車身零件
+bodyPart_car_side_mirror	後照鏡	side mirror; wing mirror; 照後鏡
+bodyPart_car_view_mirror	車內後視鏡	rearview mirror; 後視鏡; 室內鏡
+bodyPart_door_assembled	車門總成	car door; 車門; 車身零件
+bodyPart_door_front	前車門	front door; 車門; 車身零件
+bodyPart_door_rear	後車門	rear door; 車門; 車身零件
+bodyPart_exterior_roof_panel	車頂外板	roof panel; 車頂; 車身零件
+bodyPart_fender_front	前葉子板	front fender; 前翼子板; 車身零件
+bodyPart_fender_rear	後葉子板	rear fender; 後翼子板; 車身零件
+bodyPart_grille	水箱護罩	grille; 水箱罩; 進氣格柵
+bodyPart_headLight_left	左大燈	headlight; 頭燈; 車燈
+bodyPart_headlight	大燈	headlight; 頭燈; 車燈
+bodyPart_headlight_right	右大燈	headlight; 頭燈; 車燈
+bodyPart_hood	引擎蓋	hood; bonnet; 車頭蓋
+bodyPart_interior_roof_panel	車頂內襯	headliner; 車頂棚; 內裝
+bodyPart_side_skirt_left	左側裙	side skirt; 側裙; 車身套件
+bodyPart_side_skirt_right	右側裙	side skirt; 側裙; 車身套件
+bodyPart_spoiler	尾翼	spoiler; 擾流板; 車身套件
+bodyPart_tailLight	尾燈	tail light; 後燈; 車燈
+bodyPart_trunk_lid	後車廂蓋	trunk lid; 尾門; 車身零件
+bodyPart_windscreen	擋風玻璃	windshield; windscreen; 前擋
+bodyPart_wiper_blades	雨刷	wiper blade; 雨刷片
+book_open	攤開的書	open book; 書本; 書籍
+bottle_laboratory	實驗室瓶	lab bottle; 試劑瓶; 玻璃瓶
+box_blue	藍色箱子	blue box; 箱子; 收納箱
+box_cardboard	紙箱	cardboard box; carton; 瓦楞紙箱
+box_cardboard_folded_brown	摺疊紙箱（棕）	flat carton; 紙箱; 瓦楞紙箱
+box_cardboard_folded_white	摺疊紙箱（白）	flat carton; 紙箱; 瓦楞紙箱
+box_cardboard_large	大紙箱	large carton; 紙箱; 搬家箱
+box_cardboard_open	開口紙箱	open box; 紙箱; 瓦楞紙箱
+box_composition_open	開口紙箱組	open boxes; 紙箱堆; 紙箱
+box_corrugated_brown	瓦楞紙箱（棕）	corrugated box; 紙箱; carton
+box_corrugated_white	瓦楞紙箱（白）	corrugated box; 紙箱; carton
+box_cube	正方紙箱	cube box; 紙箱; 方形箱
+box_cube_brown	正方紙箱（棕）	cube box; 紙箱; 方形箱
+box_cube_white	正方紙箱（白）	cube box; 紙箱; 方形箱
+box_flat	扁紙箱	flat box; 紙箱; 薄箱
+box_flat_brown	扁紙箱（棕）	flat box; 紙箱; 薄箱
+box_flat_white	扁紙箱（白）	flat box; 紙箱; 薄箱
+box_glove	手套盒	glove box; 拋棄式手套; 衛生手套盒
+box_long	長紙箱	long box; 紙箱; 長形箱
+box_multiDepth	多深度紙箱	multi-depth box; 紙箱; 可調高度紙箱
+box_multiDepth_brown	多深度紙箱（棕）	multi-depth box; 紙箱
+box_multiDepth_white	多深度紙箱（白）	multi-depth box; 紙箱
+box_paper_office_burgundy	辦公文件盒（酒紅）	file box; 檔案盒; 收納盒
+box_paper_office_dark_green	辦公文件盒（深綠）	file box; 檔案盒; 收納盒
+box_paper_office_dark_mint	辦公文件盒（薄荷綠）	file box; 檔案盒; 收納盒
+box_printer	影印紙箱	paper box; 影印紙箱; 紙箱
+box_printer_brown	影印紙箱（棕）	paper box; 影印紙箱; 紙箱
+box_printer_white	影印紙箱（白）	paper box; 影印紙箱; 紙箱
+brakeSystem_brake_booster	煞車增壓器	brake booster; 真空助力器; 煞車
+brakeSystem_brake_master_cylinder	煞車總泵	master cylinder; 煞車主缸; 煞車
+brakeSystem_brake_pad	煞車來令片	brake pad; 煞車皮; 剎車片
+brakeSystem_brakes_assembly	煞車總成	brake assembly; 煞車系統; 剎車
+brakeSystem_caliper	煞車卡鉗	brake caliper; 卡鉗; 剎車
+brakeSystem_hose_braided	編織煞車油管	braided brake hose; 煞車管; 金屬油管
+brakeSystem_pad	煞車來令片	brake pad; 煞車皮; 剎車片
+brakeSystem_rotor	煞車碟盤	brake disc; rotor; 碟盤
+bucket_mop	拖把桶	mop bucket; 水桶; 清潔桶
+bucket_mop_yellow	黃色拖把桶	mop bucket; 水桶; 清潔桶
+bucket_utility_gray	灰色水桶	bucket; pail; 塑膠桶
+bucket_utility_red	紅色水桶	bucket; pail; 塑膠桶
+cabinet_drum_flammable	易燃物桶櫃	flammable cabinet; 防爆櫃; 安全櫃
+cabinet_file	檔案櫃	file cabinet; 文件櫃; 抽屜櫃
+carFrame_car_frame_assembled	車架總成	car frame; chassis; 底盤
+cart_computer	電腦推車	computer cart; 工作推車; 醫療推車
+cart_luggage_platform	行李平台推車	luggage cart; 手推車; 平板車
+case	箱子	case; 工具箱; 收納箱
+chair_hospital	醫院座椅	hospital chair; 陪病椅; 椅子
+chair_office_amf_black	黑色辦公椅	office chair; 電腦椅; 椅子
+chair_office_fabric_manager	布面主管椅	office chair; 主管椅; 椅子
+cleaning_abrasivePowder	去污粉	cleaning powder; 清潔粉; 去汙粉
+cleaning_barSoap	肥皂	bar soap; 香皂
+cleaning_bathproduct	沐浴用品	bath product; 沐浴乳; 洗髮精
+cleaning_broom	掃把	broom; 掃帚
+cleaning_brush	刷子	brush; 清潔刷
+cleaning_bucket_iron	鐵水桶	metal bucket; 鐵桶; 水桶
+cleaning_bucket_painted	彩繪水桶	painted bucket; 水桶
+cleaning_bucket_utilityBlueAged	舊藍色水桶	blue bucket; 水桶; 塑膠桶
+cleaning_bucket_utilityMintAged	舊薄荷綠水桶	mint bucket; 水桶; 塑膠桶
+cleaning_bucket_utilityWhiteAged	舊白色水桶	white bucket; 水桶; 塑膠桶
+cleaning_caddy	清潔用品提籃	cleaning caddy; 提籃; 收納籃
+cleaning_cleanser_bleach	漂白水	bleach; 清潔劑; 漂白劑
+cleaning_cloth	抹布	cleaning cloth; rag; 清潔布
+cleaning_cloth_crumpled	揉皺的抹布	crumpled cloth; rag; 抹布
+cleaning_dishSoap	洗碗精	dish soap; 洗潔精; 清潔劑
+cleaning_dishSoap_taiwanese	台式洗碗精	dish soap; 洗潔精; 沙拉脫
+cleaning_garbageBag	垃圾袋	garbage bag; trash bag; 塑膠袋
+cleaning_napkin	紙巾	napkin; 衛生紙; 餐巾紙
+cleaning_soapBar	肥皂	soap bar; 香皂
+cleaning_soapDispenser	給皂機	soap dispenser; 洗手乳瓶; 洗手液
+cleaning_soapHolder_plasticAged	舊塑膠肥皂盒	soap dish; 肥皂架; 肥皂盒
+cleaning_sponge	海綿	sponge; 菜瓜布; 洗碗海綿
+cleaning_spray	清潔噴霧瓶	spray bottle; 噴瓶; 清潔劑
+cleaning_squeegee	刮水器	squeegee; 玻璃刮; 刮刀
+cleaning_towel	毛巾	towel; 浴巾; 擦手巾
+cleaning_towel_crumpled	揉皺的毛巾	crumpled towel; 毛巾
+cleaning_towel_folded	摺好的毛巾	folded towel; 毛巾
+cleaning_towel_hanged	掛著的毛巾	hanging towel; 毛巾
+cleaning_trashBin_plasticBlue	藍色塑膠垃圾桶	trash bin; 垃圾桶; 回收桶
+cleaning_trashCan	垃圾桶	trash can; garbage can; 垃圾筒
+cleaning_trashCan_hexagonal	六角垃圾桶	trash can; 垃圾桶
+cleaning_trashCan_rainCover	附雨蓋垃圾桶	outdoor trash can; 戶外垃圾桶; 垃圾桶
+cleaning_wetFloorSign_folding	小心地滑告示牌	wet floor sign; 地滑警示牌; 警示牌
+cleaning_windowSpray	玻璃清潔劑	glass cleaner; window spray; 清潔噴霧
+cleaning_wipes	濕紙巾	wet wipes; 濕巾; 擦拭紙
+cleaning_wokCleaner_wooden	竹製鍋刷	wok brush; 鍋刷; 竹刷
+climate_heater_dieselTorpedo	柴油暖風機	torpedo heater; 暖風機; 熱風砲
+climate_heater_electricBox	箱型電暖器	electric heater; 電暖器; 暖氣
+climate_heater_portableElectric	攜帶式電暖器	portable heater; 電暖器; 暖氣
+climate_shopFan_airMover	工業送風機	air mover; 吹風機; 地板烘乾機
+climate_shopFan_floorAxial	落地式工業扇	floor fan; 工業風扇; 風扇
+climate_shopFan_pedestal	立式工業扇	pedestal fan; 工業風扇; 風扇
+clogs_hospital	醫護拖鞋	hospital clogs; 護士鞋; 洞洞鞋
+computer_desktop_tower	桌上型電腦主機	desktop PC; PC tower; 電腦主機
+computer_keyboard	鍵盤	keyboard; 電腦鍵盤
+computer_monitor_office	電腦螢幕	monitor; display; 顯示器
+computer_mouse_office	滑鼠	mouse; 電腦滑鼠
+computer_printer_barcode	條碼印表機	label printer; 標籤機; 條碼機
+computer_printer_office	辦公印表機	printer; 印表機; 影印機
+computer_scanner_barcode	條碼掃描器	barcode scanner; 掃碼槍; 掃描槍
+computer_terminal_pos	POS 收銀機	POS terminal; 收銀機; 結帳機
+construction_delineatorPost_chainHook	掛鍊式警示柱	delineator post; 警示桿; 交通柱
+construction_fireSafetyPoint_trolley	消防站推車	fire point trolley; 滅火器架; 消防設備
+construction_firstAidPoint_trolley	急救站推車	first aid trolley; 急救箱; 救護站
+construction_trafficCone_18inch	交通錐 18吋	traffic cone; 三角錐; 角錐
+construction_trafficCone_29inch	交通錐 29吋	traffic cone; 三角錐; 角錐
+construction_trafficCone_doubleBand	雙反光帶交通錐	traffic cone; 三角錐; 角錐
+construction_wheelbarrow_metal	金屬手推車	wheelbarrow; 獨輪車; 推車
+consumable_absorbent_pad_stack	吸油棉片（疊）	absorbent pad; 吸油棉; 吸液墊
+consumable_absorbent_roll	吸油棉捲	absorbent roll; 吸油棉; 吸液棉
+consumable_additive_dpf_cleaner	DPF 清洗劑	DPF cleaner; 柴油濾清劑; 添加劑
+consumable_additive_egr_cleaner	EGR 清洗劑	EGR cleaner; 積碳清潔劑; 添加劑
+consumable_additive_oil_smoke_stop	機油止煙劑	oil additive; 止煙劑; 添加劑
+consumable_air_filter_cylindrical	圓筒空氣濾芯	air filter; 空濾; 濾芯
+consumable_air_filter_engine	引擎空氣濾芯	engine air filter; 空濾; 濾芯
+consumable_antifreeze_coolant	防凍冷卻液	antifreeze; coolant; 水箱精
+consumable_antifreeze_diesel_engine	柴油引擎防凍液	antifreeze; coolant; 水箱精
+consumable_bearing_ball	滾珠軸承	ball bearing; 軸承; bearing
+consumable_belt_serpentine	多溝皮帶	serpentine belt; 發電機皮帶; 皮帶
+consumable_belt_timing	正時皮帶	timing belt; 皮帶
+consumable_belt_timing_packaged	正時皮帶（盒裝）	timing belt; 皮帶; 包裝
+consumable_brake_fluid	煞車油	brake fluid; 剎車油; DOT4
+consumable_cabin_filter_carbon	活性碳冷氣濾網	cabin filter; 冷氣濾網; 活性碳
+consumable_cabin_filter_enhanced	冷氣濾網	cabin filter; 空調濾網; 濾網
+consumable_cup_paper	紙杯	paper cup; 免洗杯; 杯子
+consumable_differential_axle_oil	差速器油	gear oil; differential oil; 齒輪油
+consumable_engine_oil	機油	engine oil; motor oil; 潤滑油
+consumable_fuel_filter_canister	汽油濾芯	fuel filter; 汽油芯; 濾芯
+consumable_fuse_mega_orange	大型保險絲（橘）	mega fuse; 保險絲; fuse
+consumable_fuse_micro_green	微型保險絲（綠）	micro fuse; 保險絲; fuse
+consumable_fuse_midi_white	中型保險絲（白）	midi fuse; 保險絲; fuse
+consumable_fuse_midi_yellow	中型保險絲（黃）	midi fuse; 保險絲; fuse
+consumable_fuse_mini_yellow	迷你保險絲（黃）	mini fuse; 保險絲; fuse
+consumable_fuse_relay	繼電器	relay; 保險絲盒; 繼電器
+consumable_grease	潤滑脂	grease; 黃油; 牛油
+consumable_hose_coolant	冷卻水管	coolant hose; 水箱管; 水管
+consumable_hose_fuel	油管	fuel hose; 汽油管; 管子
+consumable_hose_hydraulic	液壓管	hydraulic hose; 油壓管; 高壓管
+consumable_hose_shaped	成型水管	molded hose; 水管; 管子
+consumable_hydraulic_fluid	液壓油	hydraulic oil; 油壓油; 液壓液
+consumable_lightBulb_c5w	C5W 燈泡	bulb; 車燈燈泡; 室內燈
+consumable_lightBulb_h1	H1 燈泡	headlight bulb; 大燈燈泡; 燈泡
+consumable_lightBulb_h11	H11 燈泡	fog light bulb; 霧燈燈泡; 燈泡
+consumable_lightBulb_h7	H7 燈泡	headlight bulb; 大燈燈泡; 燈泡
+consumable_lightBulb_p21w_clear	P21W 燈泡（透明）	bulb; 煞車燈泡; 燈泡
+consumable_lightBulb_p21w_small	P21W 燈泡（小）	bulb; 煞車燈泡; 燈泡
+consumable_lightBulb_py21w_amber	PY21W 燈泡（琥珀）	turn signal bulb; 方向燈泡; 燈泡
+consumable_lightBulb_w5w	W5W 燈泡	bulb; 小燈燈泡; T10
+consumable_lubricant_antiSeize	防咬合劑	anti-seize; 防卡劑; 潤滑劑
+consumable_lubricant_grease_red_tacky	紅色高黏度潤滑脂	red grease; 黃油; 潤滑脂
+consumable_lubricant_grease_white_lithium	白色鋰基潤滑脂	white lithium grease; 鋰基脂; 潤滑脂
+consumable_lubricant_oil_multi_purpose	多用途潤滑油	multipurpose oil; 潤滑油; 機油
+consumable_lubricant_silicone_super_lube	矽基潤滑劑	silicone lube; 矽利康潤滑; 潤滑劑
+consumable_lubricant_silicone_wd40	WD-40 防鏽潤滑劑	WD40; 防鏽油; 潤滑噴劑
+consumable_microfiber_towel_folded_large	超細纖維布（大，摺好）	microfiber towel; 擦車布; 抹布
+consumable_microfiber_towel_folded_small	超細纖維布（小，摺好）	microfiber towel; 擦車布; 抹布
+consumable_microfiber_towel_stack_folded	超細纖維布（疊）	microfiber towels; 擦車布; 抹布
+consumable_microfiber_towel_wrinkled	超細纖維布（皺）	microfiber towel; 擦車布; 抹布
+consumable_oil_seal_large	大型油封	oil seal; 油封; 密封圈
+consumable_organizer_condiment	調味料收納架	condiment organizer; 調味盒; 收納架
+consumable_paperTowel_roll	擦手紙捲	paper towel; 廚房紙巾; 紙捲
+consumable_resin_metalRepair	金屬修補膠	metal repair epoxy; AB膠; 補土
+consumable_sealant_seamSealer_can	接縫密封膠（罐裝）	seam sealer; 密封膠; 填縫膠
+consumable_sealant_window	車窗密封膠	window sealant; 玻璃膠; 矽利康
+consumable_solvent_cleaner	溶劑清潔劑	solvent cleaner; 去漬油; 清潔劑
+consumable_spray_solvent	溶劑噴罐	solvent spray; 化油器清潔劑; 噴罐
+consumable_sugarPacket	糖包	sugar packet; 砂糖包; 糖
+consumable_threadlocker_blue_small	藍色螺絲固定劑（小）	threadlocker; 螺絲膠; 固定劑
+consumable_threadlocker_blue_stick	藍色螺絲固定膠條	threadlocker stick; 螺絲膠; 固定劑
+consumable_transmission_fluid	變速箱油	transmission fluid; ATF; 自排油
+container_black	黑色容器	container; 罐子; 盒子
+container_bottle_clay	陶瓶	clay bottle; 陶罐; 酒瓶
+container_bottle_glass	玻璃瓶	glass bottle; 瓶子
+container_can_tin_open	開口錫罐	tin can; 罐頭; 鐵罐
+container_glossy_black	亮黑容器	container; 罐子; 盒子
+container_gray	灰色容器	container; 罐子; 盒子
+container_jar_glass_black	玻璃罐（黑）	glass jar; 罐子; 密封罐
+container_jar_glass_gold	玻璃罐（金）	glass jar; 罐子; 密封罐
+container_jar_glass_red	玻璃罐（紅）	glass jar; 罐子; 密封罐
+container_jar_glass_silver	玻璃罐（銀）	glass jar; 罐子; 密封罐
+container_orange	橘色容器	container; 罐子; 盒子
+container_plastic_grit_black	塑膠顆粒容器（黑）	plastic container; 收納盒; 盒子
+container_plastic_grit_blue	塑膠顆粒容器（藍）	plastic container; 收納盒; 盒子
+container_plastic_grit_green	塑膠顆粒容器（綠）	plastic container; 收納盒; 盒子
+container_recycle_blue	藍色回收桶	recycling bin; 回收桶; 資源回收
+container_recycle_blue_wheeled	藍色附輪回收桶	wheelie bin; 回收桶; 子母車
+container_recycle_green	綠色回收桶	recycling bin; 回收桶; 資源回收
+container_recycle_square_blue	方形藍色回收桶	recycling bin; 回收桶; 資源回收
+container_system_sterilising	滅菌容器	sterilization container; 消毒盒; 醫療
+container_vial_glass	玻璃小瓶	glass vial; 藥瓶; 試劑瓶
+container_white	白色容器	container; 罐子; 盒子
+conveyor_belt	輸送帶	conveyor belt; 傳送帶; 輸送機
+cookware_colander_bamboo	竹篩	bamboo colander; 竹籃; 濾籃
+cookware_colander_enamel_old	舊琺瑯瀝水盆	enamel colander; 濾盆; 瀝水籃
+cookware_foodCarrier_metal	金屬便當提盒	tiffin carrier; 便當盒; 提鍋
+cookware_kettle_metal	金屬水壺	kettle; 茶壺; 燒水壺
+cookware_muffinform	馬芬烤模	muffin tin; 烤盤; 蛋糕模
+cookware_pan	平底鍋	frying pan; skillet; 煎鍋
+cookware_pan_aged	舊平底鍋	frying pan; 煎鍋; 平底鍋
+cookware_pan_copper	銅平底鍋	copper pan; 煎鍋; 平底鍋
+cookware_potLid_stainlessSteel	不鏽鋼鍋蓋	pot lid; 鍋蓋
+cookware_pot_clay	砂鍋	clay pot; 陶鍋; 燉鍋
+cookware_pot_copper	銅鍋	copper pot; 湯鍋; 鍋子
+cookware_pot_enamelOld	舊琺瑯鍋	enamel pot; 湯鍋; 鍋子
+cookware_pot_stainlessSteel	不鏽鋼鍋	stainless pot; 湯鍋; 鍋子
+cookware_saucePan_aged	舊單柄鍋	saucepan; 牛奶鍋; 小鍋
+cookware_saucePan_copper	銅單柄鍋	copper saucepan; 牛奶鍋; 小鍋
+cookware_steamCooker_taiwanese	台式蒸籠鍋	steamer; 蒸鍋; 蒸籠
+cookware_steamerPot_bambooBig	大竹蒸籠	bamboo steamer; 蒸籠; 竹蒸籠
+cookware_wokPan_aged	舊中式炒鍋	wok; 炒菜鍋; 中華鍋
+coolingSystem_coolant_reservoir_tank	副水箱	coolant reservoir; 冷卻液桶; 水箱
+coolingSystem_fan_shroud	風扇護罩	fan shroud; 水箱風扇罩; 散熱
+coolingSystem_radiator	水箱	radiator; 散熱器; 散熱水箱
+coolingSystem_thermostat	節溫器	thermostat; 水龜; 恆溫器
+coolingSystem_windshield_washer_reservoir	雨刷水桶	washer reservoir; 雨刷水箱; 噴水壺
+crate_black	黑色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_blue	藍色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_gray	灰色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_green	綠色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_orange	橘色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_plywood	合板木箱	plywood crate; 木箱; 包裝箱
+crate_red	紅色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_violet	紫色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_white	白色塑膠籃	plastic crate; 物流箱; 周轉箱
+crate_yellow	黃色塑膠籃	plastic crate; 物流箱; 周轉箱
+decor_book	書	book; 書本; 擺飾
+decor_book_cooking	食譜書	cookbook; 書; 食譜
+decor_book_taiwanese	台式書本	book; 書; 古書
+decor_calendar_wallTaiwanese	台式撕日曆	wall calendar; 日曆; 農民曆
+decor_calligraphy_taiwanese	書法掛軸	calligraphy; 書法; 字畫
+decor_candle	蠟燭	candle; 燭台
+decor_candleholder	燭台	candle holder; 蠟燭台
+decor_cup_decorative	裝飾杯	decorative cup; 杯子; 擺飾
+decor_figure_frogBronze	銅蛙擺飾	bronze frog; 金蟾; 擺件
+decor_figure_jensenVintage	復古人偶擺飾	vintage figurine; 雕像; 擺件
+decor_figure_lionBronze	銅獅擺飾	bronze lion; 石獅; 擺件
+decor_figure_pixiuGlass	琉璃貔貅	pixiu; 貔貅; 招財擺件
+decor_figure_pixiuJade	玉貔貅	jade pixiu; 貔貅; 招財擺件
+decor_guitar	吉他	guitar; 樂器
+decor_mirror	鏡子	mirror; 裝飾鏡
+decor_napkin_calligraphyRed	紅色書法餐巾	red napkin; 春聯; 紅紙
+decor_painting	畫作	painting; 掛畫; 畫框
+decor_painting_taiwanese	台式畫作	painting; 國畫; 掛畫
+decor_persimmon_ornamentGlass	琉璃柿子擺飾	glass persimmon; 柿柿如意; 擺件
+decor_photoFrame	相框	photo frame; picture frame
+decor_photoFrame_taiwanese	台式相框	photo frame; 相框
+decor_photoframe	相框	photo frame; picture frame
+decor_placeMat_table_woven	編織餐墊	woven placemat; 桌墊; 餐墊
+decor_plant_big_potted	大型盆栽	large potted plant; 植物; 盆景
+decor_plant_dried_vase	乾燥花瓶	dried flowers; 花瓶; 乾燥花
+decor_plant_oregano_bunch_dried	乾燥奧勒岡束	dried oregano; 香草; 乾燥花
+decor_plant_potted	盆栽	potted plant; 植物; 盆景
+decor_plant_pottedOrchid	蘭花盆栽	orchid; 蝴蝶蘭; 盆栽
+decor_plant_pottedPachiraAquatica	發財樹盆栽	money tree; pachira; 馬拉巴栗
+decor_plant_rosemary_bunch_dried	乾燥迷迭香束	dried rosemary; 香草; 乾燥花
+decor_pot_ceramicLarge	大陶瓷花盆	ceramic pot; 花盆; 陶盆
+decor_vase	花瓶	vase; 瓶
+decor_vase_taiwanese	台式花瓶	vase; 花瓶; 青花瓷
+decor_wallClock	掛鐘	wall clock; 時鐘
+decor_wallClock_taiwanese	台式掛鐘	wall clock; 時鐘; 老時鐘
+decor_wallClock_vintage	復古掛鐘	vintage wall clock; 時鐘
+desk	書桌	desk; 辦公桌; 桌子
+detector_smoke_fire	煙霧偵測器	smoke detector; 偵煙器; 火災警報器
+detector_thermal_fire	熱感偵測器	heat detector; 差動式偵測器; 火災警報器
+device_inhaler	吸入器	inhaler; 氣喘吸入器; 噴劑
+device_otoscope	耳鏡	otoscope; 耳鏡; 醫療器材
+digitalSystem_displayPanel_wall	壁掛顯示面板	wall display; 電子看板; 螢幕
+digitalSystem_infoKiosk_vertical	直立式資訊站	info kiosk; 導覽機; 多媒體機
+digitalSystem_touchTerminal_standing	立式觸控終端機	touch kiosk; 自助點餐機; 觸控螢幕
+dishware_bowl	碗	bowl; 飯碗
+dishware_bowl_copper_large	大銅碗	copper bowl; 碗; 大碗
+dishware_bowl_decor_old	舊花碗	decorated bowl; 碗; 古碗
+dishware_bowl_large	大碗	large bowl; 碗; 湯碗
+dishware_bowl_metalLarge	不鏽鋼碗（大）	metal bowl; 鐵碗; 碗
+dishware_bowl_metalMiddle	不鏽鋼碗（中）	metal bowl; 鐵碗; 碗
+dishware_bowl_metalSmall	不鏽鋼碗（小）	metal bowl; 鐵碗; 碗
+dishware_bowl_plasticBlue	藍色塑膠碗	plastic bowl; 碗
+dishware_bowl_plasticLarge	大塑膠碗	plastic bowl; 碗
+dishware_bowl_plasticLightGreen	淺綠塑膠碗	plastic bowl; 碗
+dishware_bowl_plasticMint	薄荷綠塑膠碗	plastic bowl; 碗
+dishware_bowl_plasticOrange	橘色塑膠碗	plastic bowl; 碗
+dishware_bowl_plasticTransparent	透明塑膠碗	plastic bowl; 碗
+dishware_bowl_plasticWhite	白色塑膠碗	plastic bowl; 碗
+dishware_bowl_plasticYellow	黃色塑膠碗	plastic bowl; 碗
+dishware_bowl_taiwanese	台式碗	bowl; 碗; 大同碗
+dishware_bowl_takeAway	外帶碗	takeaway bowl; 免洗碗; 紙碗
+dishware_chopsticks_bamboo	竹筷	bamboo chopsticks; 筷子
+dishware_chopsticks_wooden	木筷	wooden chopsticks; 筷子; 免洗筷
+dishware_coffeeMaker_enamel_old	舊琺瑯咖啡壺	enamel coffee pot; 咖啡壺
+dishware_container_takeAway	外帶餐盒	takeaway box; 便當盒; 免洗餐盒
+dishware_container_takeAwayOpen	外帶餐盒（開）	takeaway box; 便當盒; 免洗餐盒
+dishware_cup_paper	紙杯	paper cup; 免洗杯
+dishware_cup_paper_stacked	疊放紙杯	stacked paper cups; 紙杯
+dishware_cup_takeAway	外帶杯	takeaway cup; 咖啡杯; 飲料杯
+dishware_cup_tea	茶杯	teacup; 杯子
+dishware_cutlery_fork	叉子	fork; 餐叉; 餐具
+dishware_cutlery_knife	餐刀	knife; 刀子; 餐具
+dishware_cutlery_spoon	湯匙	spoon; 勺子; 餐具
+dishware_cutlery_teaSpoon_old	舊茶匙	teaspoon; 小湯匙; 餐具
+dishware_cutlery_teaspoon	茶匙	teaspoon; 小湯匙; 餐具
+dishware_fairnessCup_taiwaneseTeaSet	公道杯	pitcher; 茶海; 茶具
+dishware_glass_8oz	8盎司玻璃杯	glass; 水杯; 杯子
+dishware_glass_8ozHalfFull	半滿玻璃杯	half-full glass; 水杯; 杯子
+dishware_glass_liqueur	烈酒杯	liqueur glass; shot glass; 小酒杯
+dishware_glass_shampagne	香檳杯	champagne glass; 酒杯
+dishware_glass_tumbler	平底杯	tumbler; 威士忌杯; 杯子
+dishware_glass_wine	葡萄酒杯	wine glass; 紅酒杯; 酒杯
+dishware_glass_wineFlute	笛型香檳杯	champagne flute; 酒杯
+dishware_glass_wineRed	紅酒杯	red wine glass; 酒杯
+dishware_glass_wineWhite	白酒杯	white wine glass; 酒杯
+dishware_milkPitcher_ceramic_old	舊陶瓷奶壺	milk jug; 奶盅; 奶壺
+dishware_mug	馬克杯	mug; 杯子
+dishware_mug_coffee	咖啡馬克杯	coffee mug; 咖啡杯; 杯子
+dishware_mug_taiwanese	台式馬克杯	mug; 鐵杯; 杯子
+dishware_mug_vintage	復古馬克杯	vintage mug; 琺瑯杯; 杯子
+dishware_plastic_bigPlate	大塑膠盤	plastic plate; 盤子; 免洗盤
+dishware_plastic_cup	塑膠杯	plastic cup; 免洗杯; 杯子
+dishware_plastic_fork	塑膠叉	plastic fork; 免洗叉; 叉子
+dishware_plastic_smallPlate	小塑膠盤	plastic plate; 盤子; 免洗盤
+dishware_plastic_spoon	塑膠湯匙	plastic spoon; 免洗湯匙
+dishware_plastic_tray	塑膠托盤	plastic tray; 托盤; 餐盤
+dishware_plate	盤子	plate; 碟子; 餐盤
+dishware_plate_kitchen	廚房盤子	kitchen plate; 盤子
+dishware_plate_large	大盤子	large plate; 盤子; 大盤
+dishware_plate_medium	中盤子	medium plate; 盤子
+dishware_plate_middle	中盤子	medium plate; 盤子
+dishware_plate_small	小盤子	small plate; 碟子; 小碟
+dishware_plate_soup	湯盤	soup plate; 深盤; 盤子
+dishware_plate_taiwanese	台式盤子	plate; 盤子; 大同盤
+dishware_plate_taiwaneseLarge	台式大盤	large plate; 盤子; 大盤
+dishware_plate_taiwaneseMedium	台式中盤	medium plate; 盤子
+dishware_plate_taiwaneseSide	台式小菜碟	side plate; 小碟; 醬料碟
+dishware_plate_taiwaneseSmall	台式小盤	small plate; 小碟; 盤子
+dishware_teaBowl_taiwaneseTeaSet	茶碗	tea bowl; 茶具; 蓋碗
+dishware_teaContainer_taiwaneseTeaSet	茶葉罐	tea caddy; 茶罐; 茶具
+dishware_teaCup_taiwaneseTeaSet	品茗杯	tea cup; 茶杯; 茶具
+dishware_teaPot_taiwaneseCeramic	陶瓷茶壺	ceramic teapot; 茶壺; 茶具
+dishware_teaPot_taiwaneseTeaSet	茶壺	teapot; 紫砂壺; 茶具
+dishware_teaTongs_taiwaneseTeaSet	茶夾	tea tongs; 茶具; 夾子
+dishware_teaTray_taiwaneseTeaSet	茶盤	tea tray; 茶海; 茶具
+dishware_teaset_cup_ceramic_old	舊陶瓷茶杯	ceramic cup; 茶杯; 茶具
+dishware_teaset_mug_ceramic_old	舊陶瓷馬克杯	ceramic mug; 杯子; 茶具
+dishware_teaset_mug_enamel_old	舊琺瑯杯	enamel mug; 搪瓷杯; 杯子
+dishware_teaset_pitcher_ceramic_old	舊陶瓷水壺	ceramic pitcher; 水壺; 茶具
+dishware_teaset_pitcher_enamel_old	舊琺瑯水壺	enamel pitcher; 搪瓷壺; 水壺
+dishware_teaset_plate_ceramic_old	舊陶瓷盤	ceramic plate; 盤子; 茶具
+dishware_thermos	保溫瓶	thermos; vacuum flask; 保溫杯
+dishware_thermos_plasticOld	舊塑膠保溫瓶	thermos; 熱水瓶; 保溫瓶
+dishware_thermos_taiwaneseOld	台式舊熱水瓶	thermos; 熱水瓶; 保溫瓶
+dishware_utah_teapot	猶他茶壺	Utah teapot; 茶壺; 經典測試模型
+dishware_waterContainer_taiwaneseTeaSet	水盂	water jar; 茶具; 水罐
+drainage_pumpSystem	排水泵系統	drainage pump; 抽水機; 排水
+drivetrain_axle_shaft	半軸	axle shaft; 傳動軸; 驅動軸
+drivetrain_clutch_plate	離合器片	clutch plate; 離合器; 傳動
+drivetrain_differential	差速器	differential; 差速箱; 傳動
+drivetrain_drive_shaft	傳動軸	drive shaft; propeller shaft; 傳動
+drivetrain_front_axle_differential	前軸差速器	front differential; 差速器; 傳動
+drivetrain_transfer_case	分動箱	transfer case; 四驅分動器; 傳動
+drivetrain_transmission_auto	自排變速箱	automatic transmission; 變速箱; 自動變速箱
+drivetrain_transmission_manual	手排變速箱	manual gearbox; 變速箱; 手動變速箱
+drum_fiber	紙桶	fiber drum; 纖維桶; 包裝桶
+drum_plastic_black	黑色塑膠桶	plastic drum; 化學桶; 大桶
+drum_plastic_blue	藍色塑膠桶	plastic drum; 化學桶; 大桶
+drum_plastic_natural	半透明塑膠桶	plastic drum; 化學桶; 大桶
+drum_plastic_nesting	可堆疊塑膠桶	nesting drum; 塑膠桶; 大桶
+drum_steel	鐵桶	steel drum; oil drum; 汽油桶
+electricalSystem_alternator	發電機	alternator; 汽車發電機; 電系
+electricalSystem_battery	汽車電瓶	car battery; 電池; 蓄電池
+electricalSystem_engine_control_module	引擎電腦	ECU; ECM; 行車電腦
+electricalSystem_starter	起動馬達	starter motor; 啟動馬達; 電系
+electrical_cable	電纜	cable; 電線; 線材
+electrical_main_terminal	總電源端子	main terminal; 配電箱; 接線端子
+electrical_power_shutoff	電源開關	power shutoff; 斷路器; 總開關
+electrical_power_terminal	電源端子	power terminal; 接線端子; 配電
+engineAssembly_electric_engine	電動馬達總成	electric motor; EV motor; 電動車馬達
+engineAssembly_v12_engine	V12 引擎	V12 engine; 引擎; 發動機
+engineAssembly_v6_engine	V6 引擎	V6 engine; 引擎; 發動機
+engineAssembly_v8_engine	V8 引擎	V8 engine; 引擎; 發動機
+engineComponent_belt_serpentine	多溝皮帶	serpentine belt; 皮帶; 引擎皮帶
+engineComponent_belt_tensioner	皮帶張力器	belt tensioner; 惰輪; 張力輪
+engineComponent_camshaft	凸輪軸	camshaft; 引擎零件
+engineComponent_crankshaft	曲軸	crankshaft; 引擎零件
+engineComponent_cylinder_head	汽缸蓋	cylinder head; 缸頭; 引擎零件
+engineComponent_cylinder_piston	活塞	piston; 汽缸活塞; 引擎零件
+engineComponent_engine_mount	引擎腳	engine mount; 引擎支架; 避震墊
+engineComponent_engine_oil_pan	油底殼	oil pan; 機油盆; 引擎零件
+engineComponent_flywheel	飛輪	flywheel; 引擎零件
+engineComponent_idler_pulley	惰輪	idler pulley; 皮帶輪; 引擎零件
+engineComponent_oil_filter	機油濾芯	oil filter; 機油芯; 濾芯
+engineComponent_oil_pump	機油泵	oil pump; 機油幫浦; 引擎零件
+engineComponent_spark_plug	火星塞	spark plug; 點火塞; 引擎零件
+engineComponent_supercharger	機械增壓器	supercharger; 增壓器; 渦輪
+engineComponent_timing_chain	正時鏈條	timing chain; 鏈條; 引擎零件
+engineComponent_timing_chain_camSprocket	凸輪軸鏈輪	cam sprocket; 正時齒輪; 鏈輪
+engineComponent_timing_chain_clip	正時鏈條扣	chain clip; 鏈條扣; 正時
+engineComponent_timing_chain_crankSprocket	曲軸鏈輪	crank sprocket; 正時齒輪; 鏈輪
+engineComponent_timing_chain_guide	正時鏈條導板	chain guide; 導板; 正時
+engineComponent_timing_chain_interSprocket	中間鏈輪	intermediate sprocket; 鏈輪; 正時
+engineComponent_timing_chain_tensioner	正時鏈條張力器	chain tensioner; 張力器; 正時
+engineComponent_turbocompressor	渦輪增壓器	turbocharger; turbo; 渦輪
+engineComponent_valve_lifter	氣門挺桿	valve lifter; 挺桿; 汽門
+engineComponent_valve_rocker_arm	氣門搖臂	rocker arm; 搖臂; 汽門
+engineComponent_water_pump	水泵	water pump; 水幫浦; 冷卻
+engine_gasket_head	汽缸床墊片	head gasket; 汽缸墊; 墊片
+engine_gasket_intakeManifold	進氣歧管墊片	intake gasket; 墊片; 進氣
+env_door_woodenOld	舊木門	wooden door; 門; 老門
+environment_barricade	路障	barricade; 拒馬; 封鎖架
+environment_fence	圍欄	fence; 柵欄; 圍籬
+environment_floor	地板	floor; 地面; 地磚
+equipment_3d_printer	3D 印表機	3D printer; 列印機; FDM
+equipment_airCompressor	空氣壓縮機	air compressor; 空壓機
+equipment_airDryer	空氣乾燥機	air dryer; 冷凍式乾燥機; 空壓設備
+equipment_airHoseReel_retractable	自動收捲風管輪	air hose reel; 風管捲盤; 捲管器
+equipment_alarm_siren	警報器	alarm siren; 警笛; 警示燈
+equipment_angle_bin_cart	斜口零件盒推車	bin cart; 零件車; 推車
+equipment_bench_vise	桌上虎鉗	bench vise; 老虎鉗; 台鉗
+equipment_bench_vise_heavy	重型桌上虎鉗	heavy vise; 老虎鉗; 台鉗
+equipment_buffer_polisher	拋光機	buffer; polisher; 打蠟機
+equipment_cord_reel_electric	電線捲盤	cord reel; 延長線輪; 捲線器
+equipment_diagnostic_cart	診斷儀推車	diagnostic cart; 檢測車; 推車
+equipment_extensionCord_12v	12V 延長線	12V extension cord; 延長線; 點菸器延長
+equipment_extensionCord_EV_type2	電動車 Type2 充電延長線	EV charging cable; 充電線; Type 2
+equipment_extension_12v	12V 延長線	12V extension; 延長線
+equipment_hoseReel_pressureWasher	高壓清洗機水管捲盤	pressure washer reel; 水管捲盤; 洗車
+equipment_hoseReel_wall	壁掛式水管捲盤	wall hose reel; 水管捲盤; 捲管器
+equipment_liftTable_scissorMobile	移動式剪刀升降台	scissor lift table; 升降台; 油壓升降車
+equipment_machine_vise	機用虎鉗	machine vise; 平口鉗; 虎鉗
+equipment_mechanic_tool_cart	技師工具車	tool cart; 工具推車; 工具車
+equipment_mechanic_work_tray_cart	技師工作托盤車	work tray cart; 工具車; 推車
+equipment_multi_tier_bin_cart	多層零件盒推車	bin cart; 零件車; 推車
+equipment_paintPressurePot_mobile	移動式壓力漆桶	paint pressure pot; 壓力桶; 噴漆
+equipment_paintPressurePot_tank	壓力漆桶	paint pressure tank; 壓力桶; 噴漆
+equipment_paintPumpSystem_compactTripod	三腳架噴漆泵	paint pump; 噴漆機; 無氣噴塗
+equipment_paintPumpSystem_mobileCart	推車式噴漆泵	paint pump cart; 噴漆機; 無氣噴塗
+equipment_paintPumpSystem_suctionTube	吸管式噴漆泵	paint pump; 噴漆機; 無氣噴塗
+equipment_parts_washer_cabinet	櫃式零件清洗機	parts washer; 零件清洗機; 洗件機
+equipment_parts_washer_manual	手動零件清洗槽	parts washer; 零件清洗槽; 洗件機
+equipment_parts_washer_rotary	旋轉式零件清洗機	rotary parts washer; 洗件機
+equipment_powerOutlet_autoswitch	自動切換插座	power outlet; 插座; 電源
+equipment_powerOutlet_wallMount	壁掛插座	wall outlet; 插座; 電源
+equipment_powerStrip_portable	攜帶式延長插座	power strip; 延長線; 插座
+equipment_robot_charger	機器人充電座	robot charger; 充電站; 充電樁
+equipment_robot_trolley	機器人推車	robot trolley; 推車; 運輸車
+equipment_rolling_service_cabinet	移動式維修櫃	service cabinet; 工具櫃; 推車
+equipment_rolling_tool_cabinet	移動式工具櫃	rolling tool cabinet; 工具櫃; 工具車
+equipment_rolling_tool_cabinet_heavyDuty	重型移動工具櫃	heavy tool cabinet; 工具櫃; 工具車
+equipment_rolling_tool_chest_cabinet_combo	工具箱櫃組合	tool chest; 工具櫃; 工具箱
+equipment_rolling_workstation_cabinet	移動式工作站櫃	workstation cabinet; 工作台; 工具櫃
+equipment_sprayBooth_painting	烤漆房	spray booth; 噴漆房; 烤漆間
+equipment_sprayGunCleaningStation_dualOpen	噴槍清洗機	spray gun washer; 噴槍清洗; 噴漆
+equipment_storage_bin_cart	零件盒推車	storage bin cart; 零件車; 推車
+equipment_surgeProtector_batteryClamp	電瓶夾突波保護器	surge protector; 電瓶夾; 保護器
+equipment_tool_organizer_cart	工具收納推車	tool organizer cart; 工具車; 推車
+equipment_tools_trolley	工具推車	tool trolley; 工具車; 推車
+equipment_trash_trolley	垃圾推車	trash trolley; 垃圾車; 清潔車
+equipment_utility_cart	多用途推車	utility cart; 推車; 手推車
+exhaustSystem_catalytic_converter	觸媒轉換器	catalytic converter; 觸媒; 排氣
+exhaustSystem_exhaust_assembly	排氣管總成	exhaust system; 排氣管; 排氣
+exhaustSystem_exhaust_manifold	排氣歧管	exhaust manifold; 排氣頭段; 排氣
+exhaustSystem_muffler	消音器	muffler; silencer; 排氣管尾段
+exhaustSystem_resonator	共鳴器	resonator; 中段消音器; 排氣
+extrusion_tSlot_aluminum	T 型槽鋁擠型	T-slot aluminum; 鋁擠型; 鋁型材
+facemask_medical	醫用口罩	face mask; 口罩; 外科口罩
+facilityEquipment_beverageFridge_display	飲料展示冰箱	display fridge; 冷藏櫃; 飲料櫃
+facilityFurniture_lockerUnit_multiDoor	多門置物櫃	locker; 置物櫃; 衣物櫃
+facilitySystem_beverageStation_breakArea	茶水間飲料站	beverage station; 茶水間; 咖啡吧
+facilitySystem_kitchenette_module	小廚房模組	kitchenette; 茶水間; 流理台
+factory_bolt_m04_loose	M4 螺栓（鬆）	M4 bolt; 螺絲; 螺栓
+factory_bolt_m04_tight	M4 螺栓（緊）	M4 bolt; 螺絲; 螺栓
+factory_bolt_m20_tight	M20 螺栓（緊）	M20 bolt; 螺絲; 螺栓
+factory_bolt_m4_loose	M4 螺栓（鬆）	M4 bolt; 螺絲; 螺栓
+factory_bolt_m4_tight	M4 螺栓（緊）	M4 bolt; 螺絲; 螺栓
+factory_bolt_m8_loose	M8 螺栓（鬆）	M8 bolt; 螺絲; 螺栓
+factory_bolt_m8_tight	M8 螺栓（緊）	M8 bolt; 螺絲; 螺栓
+factory_nut_m12_loose	M12 螺帽（鬆）	M12 nut; 螺母; 螺帽
+factory_nut_m12_tight	M12 螺帽（緊）	M12 nut; 螺母; 螺帽
+factory_nut_m16_loose	M16 螺帽（鬆）	M16 nut; 螺母; 螺帽
+factory_nut_m16_tight	M16 螺帽（緊）	M16 nut; 螺母; 螺帽
+factory_nut_m20_loose	M20 螺帽（鬆）	M20 nut; 螺母; 螺帽
+factory_nut_m20_tight	M20 螺帽（緊）	M20 nut; 螺母; 螺帽
+factory_nut_m4_loose	M4 螺帽（鬆）	M4 nut; 螺母; 螺帽
+factory_nut_m4_tight	M4 螺帽（緊）	M4 nut; 螺母; 螺帽
+factory_nut_m8_loose	M8 螺帽（鬆）	M8 nut; 螺母; 螺帽
+factory_nut_m8_tight	M8 螺帽（緊）	M8 nut; 螺母; 螺帽
+fauset_bathroom	浴室水龍頭	bathroom faucet; tap; 水龍頭
+fireExtinguisher_abc	ABC 乾粉滅火器	fire extinguisher; 滅火器; 乾粉
+fireExtinguisher_stand	滅火器架	extinguisher stand; 滅火器; 消防
+fireProtection_extinguisher_portable	手提滅火器	portable extinguisher; 滅火器; 消防
+fireProtection_spillKit_bag	化學品洩漏應變包	spill kit; 洩漏處理包; 吸附包
+fireProtection_spillKit_bucket	化學品洩漏應變桶	spill kit bucket; 洩漏處理桶; 吸附
+fireProtection_spillKit_cabinet_wheeled	附輪洩漏應變櫃	spill kit cabinet; 應變櫃; 吸附
+fireProtection_suppressionCylinder_fixed	固定式滅火鋼瓶	fire suppression cylinder; 滅火系統; 鋼瓶
+fixture_cabinet	櫥櫃	cabinet; 廚櫃; 櫃子
+fixture_cabinet_pantry	食品儲藏櫃	pantry cabinet; 儲物櫃; 櫃子
+fixture_cabinet_single	單門櫥櫃	single cabinet; 櫃子; 廚櫃
+fixture_cabinet_top	吊櫃	wall cabinet; 上櫃; 廚櫃
+fixture_cabinet_underSink	水槽下櫃	sink cabinet; 下櫃; 廚櫃
+fixture_ceilingLamp_old	舊吸頂燈	ceiling lamp; 天花板燈; 燈
+fixture_ceilingLamp_tube	燈管吸頂燈	tube light; 日光燈; 燈管
+fixture_ceilinglamp	吸頂燈	ceiling lamp; 天花板燈; 燈
+fixture_counter	流理台	counter; 檯面; 櫃台
+fixture_counterTop_laminatedBrown	棕色美耐板檯面	laminate countertop; 檯面; 流理台
+fixture_cupboard_metalAged	舊鐵櫃	metal cupboard; 鐵櫃; 櫃子
+fixture_fan_ceilingTaiwanese	台式吊扇	ceiling fan; 吊扇; 風扇
+fixture_faucet_brass	黃銅水龍頭	brass faucet; tap; 水龍頭
+fixture_faucet_singleLever	單把手水龍頭	single-lever faucet; 水龍頭
+fixture_faucet_stainless	不鏽鋼水龍頭	stainless faucet; 水龍頭
+fixture_faucet_vintage	復古水龍頭	vintage faucet; 水龍頭
+fixture_gasPipe_oldLong	舊瓦斯管（長）	gas pipe; 瓦斯管; 管線
+fixture_gasPipe_oldShort	舊瓦斯管（短）	gas pipe; 瓦斯管; 管線
+fixture_island	中島	kitchen island; 中島櫃; 廚房
+fixture_mirror_wallMounted	壁掛鏡	wall mirror; 鏡子; 浴室鏡
+fixture_napkinDisposal_wallMounted	壁掛衛生棉回收箱	sanitary bin; 衛生棉桶; 廁所
+fixture_sink_basin	洗手台	sink; basin; 水槽
+fixture_soapDispenser_wallMounted	壁掛給皂機	soap dispenser; 洗手乳機; 給皂器
+fixture_socket	插座	socket; outlet; 電源插座
+fixture_socket_old	舊插座	old socket; 插座
+fixture_switch	開關	light switch; 電燈開關
+fixture_switch_old	舊開關	old switch; 開關; 電燈開關
+fixture_toiletPaperHolder_double	雙捲衛生紙架	toilet paper holder; 衛生紙架; 捲筒架
+fixture_trashBin_wallMounted	壁掛垃圾桶	wall bin; 垃圾桶
+fixture_trashBin_withDispenser	附擦手紙垃圾桶	bin with dispenser; 擦手紙機; 垃圾桶
+fixture_wallHook	掛鉤	wall hook; 吊鉤; 掛勾
+fluid_transfer_jug	油壺	transfer jug; 加油壺; 量杯
+food_banana	香蕉	banana; 水果; fruit
+food_beverage_beerBottle	啤酒瓶	beer bottle; 啤酒; 酒
+food_beverage_bottledDrink	瓶裝飲料	bottled drink; 飲料; 寶特瓶
+food_beverage_bottledWater	瓶裝水	bottled water; 礦泉水; 水
+food_beverage_boxedDrink	鋁箔包飲料	juice box; 利樂包; 飲料
+food_beverage_can	鋁罐飲料	soda can; 汽水; 罐裝飲料
+food_beverage_champagneBottle	香檳瓶	champagne bottle; 香檳; 酒
+food_beverage_coffeeCup	咖啡杯	coffee cup; 咖啡; 外帶杯
+food_beverage_ginBottle	琴酒瓶	gin bottle; 琴酒; 酒
+food_beverage_rumBottle	蘭姆酒瓶	rum bottle; 蘭姆酒; 酒
+food_beverage_sodaBottle	汽水瓶	soda bottle; 汽水; 可樂
+food_beverage_tequilaBottle	龍舌蘭酒瓶	tequila bottle; 龍舌蘭; 酒
+food_beverage_vodkaBottle	伏特加酒瓶	vodka bottle; 伏特加; 酒
+food_beverage_whiskyBottle	威士忌酒瓶	whisky bottle; 威士忌; 酒
+food_bottle_mustard	芥末醬瓶	mustard; 黃芥末; 醬料
+food_box_cracker	餅乾盒	cracker box; 蘇打餅; 餅乾
+food_box_gelatin	果凍粉盒	gelatin box; 吉利丁; 果凍
+food_box_pudding	布丁粉盒	pudding box; 布丁; 甜點
+food_box_sugar	方糖盒	sugar box; 砂糖; 糖
+food_can_pottedMeat	肉醬罐頭	potted meat; 罐頭; 午餐肉
+food_can_tomatoSoup	番茄湯罐頭	tomato soup can; 罐頭; 湯
+food_can_tunaFish	鮪魚罐頭	tuna can; 罐頭; 鮪魚
+food_canned_beans	豆子罐頭	canned beans; 罐頭; 焗豆
+food_canned_fruit	水果罐頭	canned fruit; 罐頭
+food_canned_peach	水蜜桃罐頭	canned peach; 罐頭; 黃桃
+food_canned_soup	湯罐頭	canned soup; 罐頭; 濃湯
+food_condiment_ketchup	番茄醬	ketchup; 番茄醬瓶; 醬料
+food_dairy_cheese	起司	cheese; 乳酪; 芝士
+food_egg_chicken	雞蛋	egg; 蛋
+food_fish_blueTilapia	藍吳郭魚	tilapia; 吳郭魚; 魚
+food_fish_rainbowTrout	虹鱒	rainbow trout; 鱒魚; 魚
+food_fish_spottedSardine	沙丁魚	sardine; 魚
+food_fish_steelheadSalmon	虹鱒鮭	steelhead; 鮭魚; 魚
+food_fish_stripedBass	條紋鱸魚	striped bass; 鱸魚; 魚
+food_meatStrip_cured	醃肉條	cured meat; 臘肉; 肉乾
+food_packaged_box_close	包裝食品盒（關）	food box; 包裝盒; 食品
+food_packaged_box_open	包裝食品盒（開）	food box; 包裝盒; 食品
+food_packaged_bread_danish	袋裝丹麥麵包	danish pastry; 麵包; 包裝麵包
+food_packaged_bread_loaf	袋裝吐司	sliced bread; 吐司; 麵包
+food_packaged_bread_rolls	袋裝餐包	bread rolls; 餐包; 麵包
+food_packaged_mix_brownie	布朗尼預拌粉	brownie mix; 預拌粉; 烘焙
+food_packaged_mix_cake	蛋糕預拌粉	cake mix; 預拌粉; 烘焙
+food_packaged_pasta_spaghetti	義大利麵（包裝）	spaghetti; 義大利麵; pasta
+food_porkSlab_cured	醃豬肉塊	cured pork; 臘肉; 鹹豬肉
+food_poultryLeg_cured	醃雞腿	cured chicken leg; 雞腿; 臘雞
+food_prepared_bagel	貝果	bagel; 麵包
+food_prepared_baguette	法國長棍麵包	baguette; 法國麵包; 麵包
+food_prepared_bar	能量棒	snack bar; 穀物棒; 零食
+food_prepared_bread_brioche	布里歐麵包	brioche; 奶油麵包; 麵包
+food_prepared_bread_cinnamonRaisinSwirl	肉桂葡萄捲麵包	cinnamon raisin bread; 麵包
+food_prepared_bread_darkRye	黑麥麵包	rye bread; 裸麥麵包; 麵包
+food_prepared_bread_farmerSourdough	農夫酸種麵包	sourdough; 酸種麵包; 麵包
+food_prepared_bread_harvestBread	豐收麵包	harvest bread; 雜糧麵包; 麵包
+food_prepared_bread_heartSweetRoll	愛心甜麵包	heart sweet roll; 甜麵包; 麵包
+food_prepared_bread_irishSoda	愛爾蘭蘇打麵包	soda bread; 麵包
+food_prepared_bread_multigrain	多穀麵包	multigrain bread; 雜糧麵包; 麵包
+food_prepared_bread_panDiCasa	義式家常麵包	pane di casa; 鄉村麵包; 麵包
+food_prepared_bread_raisinOat	葡萄燕麥麵包	raisin oat bread; 麵包
+food_prepared_bread_raisinRoll	葡萄餐包	raisin roll; 葡萄麵包; 麵包
+food_prepared_bread_scoredSpiral	螺旋割紋麵包	scored bread; 歐式麵包; 麵包
+food_prepared_bread_sesameBreadRoll	芝麻餐包	sesame roll; 漢堡麵包; 麵包
+food_prepared_bread_sourdoughBatard	酸種巴塔麵包	sourdough batard; 酸種麵包; 麵包
+food_prepared_bread_sourdoughDeepScore	深割紋酸種麵包	sourdough; 酸種麵包; 麵包
+food_prepared_bread_tandyrNan	饢	naan; tandoor bread; 烤餅
+food_prepared_cake	蛋糕	cake; 甜點
+food_prepared_croissant	可頌	croissant; 牛角麵包; 麵包
+food_prepared_cupcake	杯子蛋糕	cupcake; 蛋糕; 甜點
+food_prepared_donut	甜甜圈	donut; doughnut; 甜點
+food_prepared_hotDog	熱狗堡	hot dog; 熱狗; 速食
+food_prepared_hot_dog	熱狗堡	hot dog; 熱狗; 速食
+food_prepared_steak	牛排	steak; 肉; 牛肉
+food_prepared_waffle	鬆餅	waffle; 格子鬆餅; 甜點
+food_processed_boxedCereal	盒裝麥片	cereal box; 早餐穀片; 玉米片
+food_processed_boxedFood	盒裝食品	boxed food; 食品盒; 包裝食品
+food_processed_boxed_cereal	盒裝麥片	cereal box; 早餐穀片; 玉米片
+food_processed_cannedFood	罐頭食品	canned food; 罐頭
+food_processed_chips	洋芋片	potato chips; crisps; 零食
+food_processed_chocolate	巧克力	chocolate; 巧克力片; 零食
+food_processed_condiment	調味料	condiment; 醬料; 調味品
+food_processed_eggContainer	蛋盒	egg carton; 雞蛋盒; 蛋
+food_processed_jam	果醬	jam; 果醬罐; 抹醬
+food_processed_ketchup	番茄醬	ketchup; 醬料
+food_processed_milk	牛奶	milk; 鮮奶; 牛奶盒
+food_processed_yogurt	優格	yogurt; 優酪乳; 乳製品
+food_produce_apple	蘋果	apple; 水果; fruit
+food_produce_apple_grannySmith	青蘋果	green apple; Granny Smith; 蘋果
+food_produce_apple_redDelicous	紅蘋果	red apple; Red Delicious; 蘋果
+food_produce_avocado	酪梨	avocado; 牛油果; 水果
+food_produce_banana	香蕉	banana; 水果; fruit
+food_produce_banana_bunch	一串香蕉	banana bunch; 香蕉; 水果
+food_produce_bellPepper	甜椒	bell pepper; 青椒; 彩椒
+food_produce_bitterMelon	苦瓜	bitter melon; bitter gourd; 蔬菜
+food_produce_bocChoy	青江菜	bok choy; 小白菜; 蔬菜
+food_produce_broccoli	花椰菜	broccoli; 青花菜; 蔬菜
+food_produce_carrot	紅蘿蔔	carrot; 胡蘿蔔; 蔬菜
+food_produce_cheese	起司	cheese; 乳酪; 芝士
+food_produce_corn	玉米	corn; maize; 蔬菜
+food_produce_cornCob	玉米棒	corn cob; 玉米; 蔬菜
+food_produce_cucumber	小黃瓜	cucumber; 黃瓜; 蔬菜
+food_produce_dragonFruit	火龍果	dragon fruit; pitaya; 水果
+food_produce_eggplant	茄子	eggplant; aubergine; 蔬菜
+food_produce_freshCarrot	帶葉紅蘿蔔	fresh carrot; 胡蘿蔔; 蔬菜
+food_produce_garlic	大蒜	garlic; 蒜頭; 蔬菜
+food_produce_garlic_bulb	蒜頭	garlic bulb; 大蒜; 蔬菜
+food_produce_grape	葡萄	grapes; 水果; fruit
+food_produce_kiwi	奇異果	kiwi; 獼猴桃; 水果
+food_produce_lemon	檸檬	lemon; 水果
+food_produce_lime	萊姆	lime; 青檸; 水果
+food_produce_mango	芒果	mango; 水果
+food_produce_mushroom	香菇	mushroom; 蘑菇; 菇類
+food_produce_onion	洋蔥	onion; 蔬菜
+food_produce_orange	柳橙	orange; 橘子; 水果
+food_produce_peach	桃子	peach; 水蜜桃; 水果
+food_produce_pear	梨子	pear; 西洋梨; 水果
+food_produce_potato	馬鈴薯	potato; 洋芋; 蔬菜
+food_produce_squash	南瓜	squash; pumpkin; 蔬菜
+food_produce_strawberry	草莓	strawberry; 水果
+food_produce_sweetPotato	地瓜	sweet potato; 番薯; 蔬菜
+food_produce_tangerine	橘子	tangerine; mandarin; 水果
+food_produce_tomato	番茄	tomato; 蕃茄; 蔬菜
+food_produce_zucchini	櫛瓜	zucchini; courgette; 蔬菜
+food_sausage_cured	臘腸	cured sausage; 香腸; 臘肉
+fuelSystem_carburetor	化油器	carburetor; 化油器; 供油
+fuelSystem_fuel_injector	噴油嘴	fuel injector; 噴射嘴; 供油
+fuelSystem_fuel_pump_assembly	汽油泵總成	fuel pump; 汽油幫浦; 供油
+fuelSystem_fuel_tank	油箱	fuel tank; 汽油箱; 供油
+fuelSystem_intake_manifold	進氣歧管	intake manifold; 進氣; 引擎零件
+furniture_bench_woodenSmall	小木凳	wooden bench; 長凳; 板凳
+furniture_chair_wooden_old	舊木椅	wooden chair; 椅子; 木椅
+furniture_coffeeTable	茶几	coffee table; 客廳桌; 桌子
+furniture_couch	沙發	couch; sofa; 長沙發
+furniture_counter_coffeeStation	咖啡吧台	coffee station; 吧台; 櫃台
+furniture_highstool	高腳椅	bar stool; 吧台椅; 椅子
+furniture_sideTable_woodenVintage	復古木邊桌	side table; 邊几; 桌子
+furniture_stand	架子	stand; 展示架; 置物架
+furniture_stool_woodenOld	舊木凳	wooden stool; 板凳; 凳子
+furniture_stool_wooden_old	舊木凳	wooden stool; 板凳; 凳子
+furniture_table_coffee_low	矮茶几	low coffee table; 茶几; 桌子
+furniture_trashBin_lid	附蓋垃圾桶	lidded bin; 垃圾桶
+furniture_workbench_modular	模組化工作台	modular workbench; 工作桌; 工作台
+furniture_workbench_standard	標準工作台	workbench; 工作桌; 工作台
+grid_ceiling	輕鋼架天花板	ceiling grid; 天花板; 吊頂
+grocery_aperitivo_bottled	開胃酒瓶	aperitif; 開胃酒; 酒
+grocery_appleCider_can	罐裝蘋果酒	apple cider; 蘋果酒; 罐裝
+grocery_bakery_baguette	法國長棍麵包	baguette; 法國麵包; 麵包
+grocery_bakery_bread	麵包	bread; 吐司; 麵包
+grocery_bakery_bread_cutted	切片麵包	sliced bread; 吐司; 麵包
+grocery_bakery_cookie_palmieres	蝴蝶酥	palmier; 蝴蝶餅; 餅乾
+grocery_bakery_croissant	可頌	croissant; 牛角麵包
+grocery_bakery_croissant_chocolate	巧克力可頌	chocolate croissant; 可頌; 麵包
+grocery_beer_canned	罐裝啤酒	canned beer; 啤酒; 罐裝
+grocery_beer_cannedOpen	開罐啤酒	open beer can; 啤酒; 罐裝
+grocery_butterBulk_cardboard	大塊奶油（紙盒）	bulk butter; 奶油; 牛油
+grocery_chiliPepper_bowl	一碗辣椒	chili peppers; 辣椒; 香料
+grocery_chiliPowder_jarred	辣椒粉罐	chili powder; 辣椒粉; 香料
+grocery_cinnamonStick_dried	肉桂棒	cinnamon stick; 肉桂; 香料
+grocery_cloves_jarred	丁香罐	cloves; 丁香; 香料
+grocery_condiment_mustard_dijon	第戎芥末醬	Dijon mustard; 芥末醬; 醬料
+grocery_condiment_oliveOil_bottled	橄欖油	olive oil; 食用油; 油
+grocery_condiment_pepperShaker	胡椒罐	pepper shaker; 胡椒; 調味罐
+grocery_condiment_saltShaker	鹽罐	salt shaker; 鹽; 調味罐
+grocery_cookies_packaged	袋裝餅乾	packaged cookies; 餅乾; 零食
+grocery_crystalSugar_jarred	冰糖罐	rock sugar; 冰糖; 糖
+grocery_cumin_jarred	孜然罐	cumin; 孜然; 香料
+grocery_dairy_butter	奶油	butter; 牛油; 乳製品
+grocery_fermentedBeanCurd_jarred	豆腐乳	fermented tofu; 腐乳; 豆腐乳
+grocery_fishSeasoning_packaged	魚料理調味包	fish seasoning; 調味包; 香料
+grocery_fish_inBowlLarge	大碗裝魚	fish in bowl; 魚; 料理
+grocery_fiveFingerPeach_jarred	五指毛桃罐	five-finger peach; 五指毛桃; 中藥材
+grocery_fructoseSyrup_bottled	果糖瓶	fructose syrup; 果糖; 糖漿
+grocery_ginseng_jarred	人參罐	ginseng; 人參; 中藥材
+grocery_glutamate_paperBox	味精盒	MSG; monosodium glutamate; 味精
+grocery_gojiBerries_driedJarred	枸杞罐	goji berries; 枸杞; 中藥材
+grocery_grainVinegar_bottled	穀物醋	grain vinegar; 白醋; 醋
+grocery_jarred_sugar	糖罐	sugar jar; 砂糖; 糖
+grocery_kaoliang_bottled	高粱酒	kaoliang; sorghum liquor; 金門高粱
+grocery_lotusSeeds_driedJarred	蓮子罐	lotus seeds; 蓮子; 乾貨
+grocery_mungBeans_jarred	綠豆罐	mung beans; 綠豆; 豆類
+grocery_orangePeels_driedJarred	陳皮罐	dried orange peel; 陳皮; 中藥材
+grocery_pantry_spice_jarred	香料罐	spice jar; 香料; 調味料
+grocery_peanutOil_bottled	花生油（瓶）	peanut oil; 食用油; 油
+grocery_peanutOil_jugged	花生油（桶）	peanut oil jug; 食用油; 油
+grocery_pepperCorn_jarred	胡椒粒罐	peppercorns; 胡椒粒; 香料
+grocery_pepper_green	青椒	green pepper; 青椒; 蔬菜
+grocery_pepper_greenInBag	袋裝青椒	green peppers in bag; 青椒; 蔬菜
+grocery_readyMeal_riceWhitePlate	白飯盤	plate of rice; 白飯; 米飯
+grocery_readyMeal_soySauceBowl	醬油碟	soy sauce dish; 醬油; 醬料碟
+grocery_redDates_driedJarred	紅棗罐	red dates; jujube; 紅棗
+grocery_riceFlour_packaged	在來米粉	rice flour; 米粉; 粉類
+grocery_riceNoodles_taiwanese	台式米粉	rice noodles; 米粉; 新竹米粉
+grocery_riceWine_bottled	米酒	rice wine; 米酒; 料理酒
+grocery_riceWine_shaoxingBottled	紹興酒	Shaoxing wine; 紹興; 料理酒
+grocery_rice_packaged	袋裝米	packaged rice; 白米; 米
+grocery_rice_sack	米袋	rice sack; 白米; 米
+grocery_saltContainer_plastic	塑膠鹽罐	salt container; 鹽; 調味罐
+grocery_seitan_jarred	麵筋罐頭	seitan; 麵筋; 罐頭
+grocery_sesamePaste_jarred	芝麻醬	sesame paste; 芝麻醬; 醬料
+grocery_snack_chips_packaged	袋裝洋芋片	potato chips; 洋芋片; 零食
+grocery_soySauce_bottled	醬油	soy sauce; 醬油瓶; 醬料
+grocery_starAnise_jarred	八角罐	star anise; 八角; 香料
+grocery_sweetChilliSauce_jarred	甜辣醬	sweet chili sauce; 甜辣醬; 醬料
+grocery_walnut_dried	核桃	walnut; 堅果; 核桃仁
+grocery_walnuts_driedJarred	核桃罐	walnuts; 堅果; 核桃
+grocery_wheatFlour_packaged	麵粉	wheat flour; 麵粉; 中筋麵粉
+grocery_wine_whiteBottle	白酒瓶	white wine; 葡萄酒; 酒
+handTool_air_ratchet	氣動棘輪扳手	air ratchet; 氣動扳手; 棘輪
+handTool_breakerBar_long	長力桿	breaker bar; 扳手桿; 套筒桿
+handTool_extension_bar	套筒接桿	extension bar; 延長桿; 套筒
+handTool_hammer_crossPeen	橫頭錘	cross peen hammer; 鐵鎚; 槌子
+handTool_hammer_deadBlow	無反彈錘	dead blow hammer; 槌子; 鐵鎚
+handTool_hammer_rubberMallet	橡膠槌	rubber mallet; 膠槌; 槌子
+handTool_hammer_sledge	大鐵鎚	sledgehammer; 大槌; 鐵鎚
+handTool_hammer_softFace	軟面錘	soft face hammer; 槌子; 塑膠槌
+handTool_hexDriver_tHandle	T 型六角扳手	T-handle hex key; 六角扳手; 內六角
+handTool_hexKey_lShape_assembled	L 型六角扳手組	allen key set; 六角扳手; 內六角
+handTool_knife_foldingUtility	折疊美工刀	folding utility knife; 美工刀; 刀
+handTool_knife_retractableBlade	伸縮美工刀	box cutter; 美工刀; 刀
+handTool_pliers_circlip	扣環鉗	circlip pliers; 卡簧鉗; 鉗子
+handTool_pliers_combination	鋼絲鉗	combination pliers; 老虎鉗; 鉗子
+handTool_pliers_diagonal_cutting	斜口鉗	diagonal cutter; 剪線鉗; 鉗子
+handTool_pliers_groove_joint	鯉魚鉗	tongue-and-groove pliers; 水管鉗; 鉗子
+handTool_pliers_groove_joint_10in	鯉魚鉗 10吋	groove joint pliers; 水管鉗; 鉗子
+handTool_pliers_groove_joint_12in	鯉魚鉗 12吋	groove joint pliers; 水管鉗; 鉗子
+handTool_pliers_groove_joint_16in	鯉魚鉗 16吋	groove joint pliers; 水管鉗; 鉗子
+handTool_pliers_groove_joint_8in	鯉魚鉗 8吋	groove joint pliers; 水管鉗; 鉗子
+handTool_pliers_hoseClamp	束環鉗	hose clamp pliers; 管夾鉗; 鉗子
+handTool_pliers_locking	萬能鉗	locking pliers; vise grip; 大力鉗
+handTool_pliers_long_nose	尖嘴鉗	needle nose pliers; 尖口鉗; 鉗子
+handTool_pliers_long_nose_curved	彎尖嘴鉗	bent nose pliers; 尖嘴鉗; 鉗子
+handTool_pry_bar_11_8in	撬棒 11.8吋	pry bar; 撬棍; 鐵撬
+handTool_pry_bar_17_7in	撬棒 17.7吋	pry bar; 撬棍; 鐵撬
+handTool_pry_bar_23_6in	撬棒 23.6吋	pry bar; 撬棍; 鐵撬
+handTool_pry_bar_7_9in	撬棒 7.9吋	pry bar; 撬棍; 鐵撬
+handTool_pry_bar_flat	扁撬棒	flat pry bar; 撬棍; 鐵撬
+handTool_pry_bar_hook	鉤頭撬棒	hook pry bar; 撬棍; 鐵撬
+handTool_pry_bar_metal_fork	叉頭撬棒	fork pry bar; 撬棍; 鐵撬
+handTool_pry_bar_wide	寬撬棒	wide pry bar; 撬棍; 鐵撬
+handTool_ratchet	棘輪扳手	ratchet; 套筒扳手; 棘輪
+handTool_screwdriver_phillips_ph1	十字起子 PH1	Phillips screwdriver; 螺絲起子; 十字螺絲刀
+handTool_screwdriver_phillips_ph2	十字起子 PH2	Phillips screwdriver; 螺絲起子; 十字螺絲刀
+handTool_screwdriver_slotted_4mm	一字起子 4mm	flathead screwdriver; 螺絲起子; 一字螺絲刀
+handTool_screwdriver_slotted_55mm	一字起子 5.5mm	flathead screwdriver; 螺絲起子; 一字螺絲刀
+handTool_screwdriver_slotted_65mm	一字起子 6.5mm	flathead screwdriver; 螺絲起子; 一字螺絲刀
+handTool_screwdriver_torx_t10	星型起子 T10	Torx screwdriver; 梅花起子; 螺絲起子
+handTool_screwdriver_torx_t20	星型起子 T20	Torx screwdriver; 梅花起子; 螺絲起子
+handTool_screwdriver_torx_t30	星型起子 T30	Torx screwdriver; 梅花起子; 螺絲起子
+handTool_socket_11_32in	套筒 11/32吋	socket; 套筒頭; 套筒扳手
+handTool_socket_13_16in	套筒 13/16吋	socket; 套筒頭; 套筒扳手
+handTool_socket_15_16in	套筒 15/16吋	socket; 套筒頭; 套筒扳手
+handTool_socket_15_32in	套筒 15/32吋	socket; 套筒頭; 套筒扳手
+handTool_socket_19_32in	套筒 19/32吋	socket; 套筒頭; 套筒扳手
+handTool_socket_1_1_4in	套筒 1-1/4吋	socket; 套筒頭; 套筒扳手
+handTool_socket_1_1_8in	套筒 1-1/8吋	socket; 套筒頭; 套筒扳手
+handTool_socket_1_2in	套筒 1/2吋	socket; 套筒頭; 套筒扳手
+handTool_socket_1_3_16in	套筒 1-3/16吋	socket; 套筒頭; 套筒扳手
+handTool_socket_1_5_16in	套筒 1-5/16吋	socket; 套筒頭; 套筒扳手
+handTool_socket_1_7_16in	套筒 1-7/16吋	socket; 套筒頭; 套筒扳手
+handTool_socket_21_32in	套筒 21/32吋	socket; 套筒頭; 套筒扳手
+handTool_socket_3_4in	套筒 3/4吋	socket; 套筒頭; 套筒扳手
+handTool_socket_3_8in	套筒 3/8吋	socket; 套筒頭; 套筒扳手
+handTool_socket_5_16in	套筒 5/16吋	socket; 套筒頭; 套筒扳手
+handTool_socket_5_8in	套筒 5/8吋	socket; 套筒頭; 套筒扳手
+handTool_socket_7_16in	套筒 7/16吋	socket; 套筒頭; 套筒扳手
+handTool_socket_7_8in	套筒 7/8吋	socket; 套筒頭; 套筒扳手
+handTool_socket_9_16in	套筒 9/16吋	socket; 套筒頭; 套筒扳手
+handTool_torque_wrench	扭力扳手	torque wrench; 扭力板手; 扳手
+handTool_wrench_13_16in	扳手 13/16吋	wrench; spanner; 開口扳手
+handTool_wrench_15_16in	扳手 15/16吋	wrench; spanner; 開口扳手
+handTool_wrench_1_2in	扳手 1/2吋	wrench; spanner; 開口扳手
+handTool_wrench_3_4in	扳手 3/4吋	wrench; spanner; 開口扳手
+handTool_wrench_3_8in	扳手 3/8吋	wrench; spanner; 開口扳手
+handTool_wrench_5_8in	扳手 5/8吋	wrench; spanner; 開口扳手
+handTool_wrench_7_16in	扳手 7/16吋	wrench; spanner; 開口扳手
+handTool_wrench_7_8in	扳手 7/8吋	wrench; spanner; 開口扳手
+handTool_wrench_9_16in	扳手 9/16吋	wrench; spanner; 開口扳手
+handTool_wrench_adjustable	活動扳手	adjustable wrench; 活口扳手; 扳手
+handTool_wrench_armorers	槍械扳手	armorer's wrench; 扳手
+handTool_wrench_basin	水龍頭扳手	basin wrench; 水槽扳手; 扳手
+handTool_wrench_chain	鏈條扳手	chain wrench; 鏈條管鉗; 扳手
+handTool_wrench_combination	複合扳手	combination wrench; 梅開扳手; 扳手
+handTool_wrench_dogBone	狗骨扳手	dog bone wrench; 套筒扳手; 扳手
+handTool_wrench_monkey	猴子扳手	monkey wrench; 活動扳手; 扳手
+handTool_wrench_pedal	踏板扳手	pedal wrench; 腳踏車扳手; 扳手
+handTool_wrench_pipe	管子鉗	pipe wrench; 水管扳手; 扳手
+handTool_wrench_pliers	鉗式扳手	pliers wrench; 鉗子; 扳手
+handTool_wrench_spud	扳手撬棒	spud wrench; 鷹嘴扳手; 扳手
+handTool_wrench_tap	絲攻扳手	tap wrench; 攻牙扳手; 扳手
+handTool_wrench_torque	扭力扳手	torque wrench; 扳手
+handTruck_convertible_aluminum	鋁製兩用手推車	convertible hand truck; 手推車; 搬運車
+handTruck_convertible_steel_orange	橘色鋼製兩用手推車	convertible hand truck; 手推車; 搬運車
+handTruck_convertible_steel_red	紅色鋼製兩用手推車	convertible hand truck; 手推車; 搬運車
+hardware_bearingPin	軸承銷	bearing pin; 銷子; 插銷
+hardware_bearing_caster	腳輪軸承	caster bearing; 腳輪; 軸承
+hardware_bolt_m04_loose	M4 螺栓（鬆）	M4 bolt; 螺絲; 螺栓
+hardware_bolt_m04_tight	M4 螺栓（緊）	M4 bolt; 螺絲; 螺栓
+hardware_bolt_m12_loose	M12 螺栓（鬆）	M12 bolt; 螺絲; 螺栓
+hardware_bolt_m12_tight	M12 螺栓（緊）	M12 bolt; 螺絲; 螺栓
+hardware_bolt_m16_loose	M16 螺栓（鬆）	M16 bolt; 螺絲; 螺栓
+hardware_bolt_m16_tight	M16 螺栓（緊）	M16 bolt; 螺絲; 螺栓
+hardware_bolt_m20_loose	M20 螺栓（鬆）	M20 bolt; 螺絲; 螺栓
+hardware_bolt_m20_tight	M20 螺栓（緊）	M20 bolt; 螺絲; 螺栓
+hardware_bracket_largeCorner	大型角碼	corner bracket; L型支架; 角鐵
+hardware_bracket_smallCorner	小型角碼	corner bracket; L型支架; 角鐵
+hardware_caster	腳輪	caster; 輪子; 萬向輪
+hardware_gear_base	齒輪底座	gear base; 齒輪; 機構
+hardware_gear_base_base	齒輪底座（基座）	gear base; 齒輪; 機構
+hardware_gear_base_physics	齒輪底座（物理）	gear base; 齒輪; 機構
+hardware_gear_large	大齒輪	large gear; 齒輪; gear
+hardware_gear_large_base	大齒輪（含底座）	large gear; 齒輪; gear
+hardware_gear_medium	中齒輪	medium gear; 齒輪; gear
+hardware_gear_medium_base	中齒輪（含底座）	medium gear; 齒輪; gear
+hardware_gear_small	小齒輪	small gear; 齒輪; gear
+hardware_gear_small_base	小齒輪（含底座）	small gear; 齒輪; gear
+hardware_screw	螺絲	screw; 螺釘
+hardware_screw_95	螺絲 95	screw; 螺釘
+hardware_screw_99_physics	螺絲 99（物理）	screw; 螺釘
+hardware_screw_m3	M3 螺絲	M3 screw; 螺絲; 螺釘
+hopper_dumpling_steel_blue	藍色鋼製傾倒式料斗	tipping hopper; 自卸料斗; 料斗
+hopper_dumpling_steel_red	紅色鋼製傾倒式料斗	tipping hopper; 自卸料斗; 料斗
+hvac_vent_system	通風管	air duct; 風管; 空調
+hvac_vent_system_center	通風管（三通）	duct tee; 風管; 空調
+hvac_vent_system_corner	通風管（彎頭）	duct elbow; 風管; 空調
+hvac_vent_system_mount	通風管吊架	duct mount; 風管; 空調
+hvac_vent_system_straight	通風管（直管）	straight duct; 風管; 空調
+ibcTank	IBC 噸桶	IBC tote; 噸桶; 儲桶
+ibcTank_heater	IBC 噸桶加熱器	IBC heater; 噸桶; 加熱
+ibcTank_steel_stainless	不鏽鋼 IBC 噸桶	stainless IBC; 噸桶; 儲桶
+instrument_adams_pliers	亞當斯鉗	Adams pliers; 牙科鉗; 醫療器械
+instrument_artery_forceps	止血鉗	artery forceps; hemostat; 手術器械
+instrument_artery_forceps_curved	彎止血鉗	curved hemostat; 止血鉗; 手術器械
+instrument_bone_clamp	骨夾	bone clamp; 骨科器械; 手術器械
+instrument_bone_forceps	骨鉗	bone forceps; 骨科器械; 手術器械
+instrument_bone_hook	骨鉤	bone hook; 骨科器械; 手術器械
+instrument_bone_mallet	骨槌	bone mallet; 骨科器械; 手術器械
+instrument_bone_rongeurs	咬骨鉗	bone rongeur; 骨科器械; 手術器械
+instrument_bone_rongeurs_angled	角度咬骨鉗	angled rongeur; 咬骨鉗; 手術器械
+instrument_bone_rongeurs_curved	彎咬骨鉗	curved rongeur; 咬骨鉗; 手術器械
+instrument_hand_drill	手術手搖鑽	surgical hand drill; 骨鑽; 手術器械
+instrument_knife	手術刀	scalpel; surgical knife; 手術器械
+instrument_nasal_forceps	鼻鏡鉗	nasal forceps; 耳鼻喉器械; 手術器械
+instrument_storage	器械收納盒	instrument tray; 器械盒; 手術器械
+instrument_wire_cutters	鋼絲剪	wire cutters; 剪線鉗; 手術器械
+interiorPart_armrest_assembly	扶手總成	armrest; 中央扶手; 內裝
+interiorPart_bucket_seat	桶型座椅	bucket seat; 賽車椅; 汽車座椅
+interiorPart_dashboard	儀表板	dashboard; 中控台; 內裝
+interiorPart_dashboard_panel_assembly	儀表板總成	dashboard assembly; 儀表板; 內裝
+interiorPart_rear_seat	後座椅	rear seat; 汽車座椅; 內裝
+interiorPart_sun_visor	遮陽板	sun visor; 遮陽; 內裝
+kitchenware_bottle_glass	玻璃瓶	glass bottle; 瓶子; 廚房用品
+kitchenware_bowl	碗	bowl; 廚房用品
+kitchenware_cup	杯子	cup; 廚房用品
+kitchenware_cuttingBoard	砧板	cutting board; chopping board; 切菜板
+kitchenware_fork	叉子	fork; 餐具
+kitchenware_jug	水壺	jug; pitcher; 水瓶
+kitchenware_kettle	水壺	kettle; 燒水壺; 茶壺
+kitchenware_knife	菜刀	kitchen knife; 刀子; 廚刀
+kitchenware_ladle	湯杓	ladle; 大湯匙; 勺子
+kitchenware_mug	馬克杯	mug; 杯子
+kitchenware_pan	平底鍋	pan; 煎鍋
+kitchenware_rollingPin	擀麵棍	rolling pin; 桿麵棍
+kitchenware_shaker	調味罐	shaker; 胡椒罐; 鹽罐
+kitchenware_spatula	鍋鏟	spatula; 煎匙; 鏟子
+kitchenware_spoon	湯匙	spoon; 勺子
+kitchenware_tray	托盤	tray; 餐盤
+labware_beaker_500ml	500ml 燒杯	beaker; 燒杯; 實驗器材
+labware_cabinet	實驗室櫃	lab cabinet; 實驗櫃; 試劑櫃
+labware_tableClosed	實驗桌（關閉）	lab bench; 實驗桌
+labware_table_seattle	實驗桌（Seattle）	lab table; 實驗桌
+labware_table_thorlabs	光學實驗桌（Thorlabs）	optical table; 光學桌; 實驗桌
+ladder_extention_fiberglass	玻璃纖維延伸梯	extension ladder; 伸縮梯; 梯子
+ladder_multiPurpose_aluminium	鋁製多用途梯	multi-purpose ladder; 折梯; 梯子
+ladder_rolling_yellow	黃色移動梯	rolling ladder; 倉儲梯; 梯子
+ladder_step_aluminium	鋁製馬椅梯	step ladder; 人字梯; 梯子
+ladder_step_aluminium_double	鋁製雙面梯	double step ladder; 人字梯; 梯子
+ladder_step_fiberglass_heavyDuty	重型玻璃纖維梯	fiberglass ladder; 絕緣梯; 梯子
+ladder_step_folding	折疊踏梯	folding step stool; 摺疊梯; 梯子
+ladder_step_rolling	移動踏梯	rolling step; 移動梯; 梯子
+lamp_ceiling_1m_rectangle	1米長方吸頂燈	ceiling light; 平板燈; 燈
+lamp_ceiling_50cm_square	50公分方形吸頂燈	ceiling light; 平板燈; 燈
+lamp_ceiling_corner	角落吸頂燈	corner light; 燈
+light_surgical_ceiling_frame	手術無影燈	surgical light; 手術燈; 無影燈
+lighting_candles_tea	茶燭	tea lights; 小蠟燭; 蠟燭
+lighting_lamp_table	檯燈	table lamp; 桌燈; 燈
+lighting_main_light	主燈	main light; 燈具; 燈
+lighting_main_mount	燈具座	light mount; 燈座; 燈
+lighting_overheadLed_hexGrid	六角 LED 吊燈	hex LED light; 蜂巢燈; 洗車燈
+lighting_overheadLed_lightPanel	LED 平板燈	LED panel; 平板燈; 燈
+lighting_overheadLed_rectangularFrame	方框 LED 吊燈	LED frame light; 吊燈; 燈
+lighting_tableLamp_old	舊檯燈	old table lamp; 檯燈; 燈
+lighting_taskLight_adjustableArmBench	可調臂工作燈	adjustable arm lamp; 工作燈; 檯燈
+lighting_taskLight_cordedInspection	有線檢修燈	inspection light; 工作燈; 手持燈
+lighting_taskLight_foldableCeiling	折疊式天花工作燈	foldable work light; 工作燈; 燈
+lighting_taskLight_linearStripBench	條形桌面工作燈	strip light; 工作燈; 燈
+lighting_taskLight_portableWork	攜帶式工作燈	portable work light; 工作燈; 投光燈
+lighting_taskLight_rigidInspection	硬式檢修燈	inspection light; 工作燈; 手電筒
+lighting_taskLight_suspendedLinearBench	吊掛條形工作燈	hanging strip light; 工作燈; 燈
+lighting_taskLight_tripodFlood	三腳架投光燈	tripod flood light; 工作燈; 投射燈
+machineGuard	機械防護罩	machine guard; 安全護欄; 防護網
+machine_coffee_vending	咖啡販賣機	coffee vending machine; 咖啡機; 販賣機
+machine_vending_snacksDrinks	零食飲料販賣機	vending machine; 自動販賣機; 販賣機
+magazines_stack	一疊雜誌	magazines; 雜誌; 書報
+measurement_clock_alarm	鬧鐘	alarm clock; 時鐘
+measurement_ruler_speedsquare	三角尺	speed square; 角尺; 直角尺
+medical_sample_bag	檢體袋	specimen bag; 樣本袋; 醫療
+mirror_bathroom	浴室鏡	bathroom mirror; 鏡子
+misc_bag_fabricFolded	摺好的布袋	folded fabric bag; 布袋; 環保袋
+misc_bag_paperFolded	摺好的紙袋	folded paper bag; 紙袋
+misc_bag_plasticFolded	摺好的塑膠袋	folded plastic bag; 塑膠袋
+misc_bag_shoppingPlastic	塑膠購物袋	plastic shopping bag; 塑膠袋; 購物袋
+misc_ball_baseball	棒球	baseball; 球
+misc_basket_plastic	塑膠籃	plastic basket; 籃子; 收納籃
+misc_boards_wooden	木板	wooden boards; 木材; 板材
+misc_bottle_corked	軟木塞瓶	corked bottle; 瓶子; 玻璃瓶
+misc_box_black	黑盒子	black box; 盒子
+misc_box_delivered	快遞箱	delivery box; 包裹; 紙箱
+misc_box_oranges	一箱柳橙	box of oranges; 水果箱; 柳橙
+misc_cardboardBox	紙箱	cardboard box; 紙箱
+misc_cassette_audioBlack	錄音帶（黑）	cassette tape; 卡帶; 錄音帶
+misc_cassette_audioCased	錄音帶（盒裝）	cassette case; 卡帶; 錄音帶
+misc_cassette_audioRed	錄音帶（紅）	cassette tape; 卡帶; 錄音帶
+misc_cassette_audioWhite	錄音帶（白）	cassette tape; 卡帶; 錄音帶
+misc_cube_3in	3吋方塊	3 inch cube; 方塊; 積木
+misc_eyeGlasses	眼鏡	glasses; 眼鏡
+misc_glass_vase	玻璃花瓶	glass vase; 花瓶
+misc_golfBall	高爾夫球	golf ball; 球
+misc_hanger_metal	金屬衣架	metal hanger; 衣架
+misc_headphones	耳機	headphones; 耳罩式耳機
+misc_keyBunch_modern	一串鑰匙	bunch of keys; 鑰匙串; 鑰匙
+misc_keyRing_modern	鑰匙圈	key ring; 鑰匙環
+misc_key_modern	鑰匙	key; 鎖匙
+misc_matchBox_paper	火柴盒	matchbox; 火柴
+misc_notebook	筆記本	notebook; 記事本; 本子
+misc_pole_bamboo	竹竿	bamboo pole; 竹子; 竿子
+misc_printerPaper	影印紙	printer paper; A4紙; 紙
+misc_slipper_blueLeft	藍色拖鞋（左）	slipper; 拖鞋; 室內拖
+misc_slipper_blueRight	藍色拖鞋（右）	slipper; 拖鞋; 室內拖
+misc_slipper_leatherBlack	黑色皮拖鞋	leather slipper; 拖鞋
+misc_slipper_leatherBrown	棕色皮拖鞋	leather slipper; 拖鞋
+misc_slipper_red	紅色拖鞋	slipper; 拖鞋; 藍白拖
+misc_slipper_yellow	黃色拖鞋	slipper; 拖鞋
+misc_speaker	喇叭	speaker; 音箱; 揚聲器
+misc_sticker_yellow	黃色貼紙	yellow sticker; 便利貼; 貼紙
+misc_tape_dispenser	膠帶台	tape dispenser; 膠帶座; 文具
+misc_tape_dispenser_disposable	拋棄式膠帶台	tape dispenser; 膠帶; 文具
+misc_tape_refill	膠帶補充捲	tape refill; 膠帶; 文具
+misc_toothpickHolder_ceramicOld	舊陶瓷牙籤罐	toothpick holder; 牙籤筒; 牙籤
+misc_toy_phantomMask	魅影面具	phantom mask; 面具; 玩具
+misc_toy_pongPaddle_ball	桌球	ping pong ball; 乒乓球; 球
+misc_toy_pongPaddle_bat	桌球拍	ping pong paddle; 乒乓球拍; 球拍
+modular_warehouse_a03_h10m_straight	倉庫牆模組 A03 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_a05_h10m_straight	倉庫牆模組 A05 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_a07_h10m_straight	倉庫牆模組 A07 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_a08_h10m_straight	倉庫牆模組 A08 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_a09_h10m_straight	倉庫牆模組 A09 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_a10_h10m_straight	倉庫牆模組 A10 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_a11_h10m_straight	倉庫牆模組 A11 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_a12_h10m_straight	倉庫牆模組 A12 10米直牆	warehouse wall; 倉庫; 牆面模組
+modular_warehouse_h10m_center	倉庫模組 10米中段	warehouse module; 倉庫; 建築模組
+modular_warehouse_h10m_corner_in	倉庫模組 10米內角	warehouse corner; 倉庫; 建築模組
+modular_warehouse_h10m_corner_out	倉庫模組 10米外角	warehouse corner; 倉庫; 建築模組
+modular_warehouse_h10m_straight	倉庫模組 10米直牆	warehouse wall; 倉庫; 建築模組
+modular_warehouse_h10m_straight_90	倉庫模組 10米直牆（90度）	warehouse wall; 倉庫; 建築模組
+modular_warehouse_h450cm_center	倉庫模組 4.5米中段	warehouse module; 倉庫; 建築模組
+modular_warehouse_h450cm_corner_in	倉庫模組 4.5米內角	warehouse corner; 倉庫; 建築模組
+modular_warehouse_h450cm_corner_in_mirror	倉庫模組 4.5米內角（鏡像）	warehouse corner; 倉庫; 建築模組
+modular_warehouse_h450cm_corner_out	倉庫模組 4.5米外角	warehouse corner; 倉庫; 建築模組
+modular_warehouse_h450cm_straight	倉庫模組 4.5米直牆	warehouse wall; 倉庫; 建築模組
+monitor	螢幕	monitor; 顯示器; 醫療監視器
+needle_48mm	縫合針 48mm	suture needle; 手術針; 針
+needle_58mm	縫合針 58mm	suture needle; 手術針; 針
+needle_68mm	縫合針 68mm	suture needle; 手術針; 針
+needle_78mm	縫合針 78mm	suture needle; 手術針; 針
+needle_88mm	縫合針 88mm	suture needle; 手術針; 針
+needle_surgical	手術針	surgical needle; 縫合針; 針
+pack_paper_office_black	影印紙包（黑）	paper ream; 影印紙; A4
+pack_paper_office_blue	影印紙包（藍）	paper ream; 影印紙; A4
+pack_paper_office_gray	影印紙包（灰）	paper ream; 影印紙; A4
+pack_paper_office_light_blue	影印紙包（淺藍）	paper ream; 影印紙; A4
+pack_paper_office_light_green	影印紙包（淺綠）	paper ream; 影印紙; A4
+pack_paper_office_mint	影印紙包（薄荷綠）	paper ream; 影印紙; A4
+pail_closedHead_blue	藍色閉口桶	closed head pail; 塑膠桶; 化學桶
+pail_closedHead_natural	半透明閉口桶	closed head pail; 塑膠桶; 化學桶
+pail_plastic_green	綠色塑膠桶	plastic pail; 塑膠桶; 油漆桶
+pail_plastic_red	紅色塑膠桶	plastic pail; 塑膠桶; 油漆桶
+pail_plastic_yellow	黃色塑膠桶	plastic pail; 塑膠桶; 油漆桶
+pail_screwTop_blue	藍色旋蓋桶	screw top pail; 塑膠桶
+pail_screwTop_red	紅色旋蓋桶	screw top pail; 塑膠桶
+pail_screwTop_white_glossy	亮白旋蓋桶	screw top pail; 塑膠桶
+paint_container_bottle_blue	顏料瓶（藍）	paint bottle; 壓克力顏料; 顏料
+paint_container_bottle_green	顏料瓶（綠）	paint bottle; 壓克力顏料; 顏料
+paint_container_bottle_mint	顏料瓶（薄荷綠）	paint bottle; 壓克力顏料; 顏料
+paint_container_bottle_orange	顏料瓶（橘）	paint bottle; 壓克力顏料; 顏料
+paint_container_bottle_pink	顏料瓶（粉紅）	paint bottle; 壓克力顏料; 顏料
+paint_container_bottle_red	顏料瓶（紅）	paint bottle; 壓克力顏料; 顏料
+paint_container_bottle_yellow	顏料瓶（黃）	paint bottle; 壓克力顏料; 顏料
+paint_container_bottle_yellowLight	顏料瓶（淺黃）	paint bottle; 壓克力顏料; 顏料
+paint_container_jar_blue	顏料罐（藍）	paint jar; 顏料; 油漆罐
+paint_container_jar_green	顏料罐（綠）	paint jar; 顏料; 油漆罐
+paint_container_jar_orange	顏料罐（橘）	paint jar; 顏料; 油漆罐
+paint_container_jar_pink	顏料罐（粉紅）	paint jar; 顏料; 油漆罐
+paint_container_jar_violet	顏料罐（紫）	paint jar; 顏料; 油漆罐
+paint_container_spraycan	噴漆罐	spray paint; 噴漆; 噴罐
+paint_container_tube	顏料管	paint tube; 顏料; 油畫顏料
+paint_supplies_brush	油漆刷	paint brush; 畫筆; 刷子
+paint_supplies_palletknife	調色刀	palette knife; 刮刀; 畫刀
+paint_supplies_spraygun	噴槍	spray gun; 噴漆槍; 噴漆
+paint_supplies_thinner	稀釋劑	paint thinner; 香蕉水; 溶劑
+pallet	棧板	pallet; 托盤; 卡板
+palletJack_heavyDuty	重型油壓拖板車	pallet jack; 拖板車; 手動堆高機
+palletJack_lowProfile	低底盤油壓拖板車	low profile pallet jack; 拖板車; 堆高機
+palletJack_scale	秤重油壓拖板車	scale pallet jack; 拖板車; 秤重
+pallet_assembly	棧板組	pallet; 棧板; 托盤
+pallet_assembly_brown	棧板組（棕）	pallet; 棧板; 托盤
+pallet_assembly_mixed	棧板組（混合）	pallet; 棧板; 托盤
+pallet_assembly_red	棧板組（紅）	pallet; 棧板; 托盤
+pallet_assembly_transparent	棧板組（透明）	pallet; 棧板; 托盤
+pallet_assembly_white	棧板組（白）	pallet; 棧板; 托盤
+pallet_assembly_yellow	棧板組（黃）	pallet; 棧板; 托盤
+pallet_block	塊式棧板	block pallet; 棧板; 托盤
+pallet_collar_wood	木製棧板圍框	pallet collar; 棧板框; 木框
+pallet_composition	棧板堆	pallet stack; 棧板; 托盤
+pallet_drum_wood_recycled	回收木桶用棧板	drum pallet; 棧板; 木棧板
+pallet_hygiene	衛生塑膠棧板	hygienic pallet; 塑膠棧板; 棧板
+pallet_rackable_black	黑色可上架棧板	rackable pallet; 塑膠棧板; 棧板
+pallet_rackable_blue	藍色可上架棧板	rackable pallet; 塑膠棧板; 棧板
+pallet_rackable_solid_top_blue	藍色平面可上架棧板	solid top pallet; 塑膠棧板; 棧板
+pallet_rough_black	黑色粗面棧板	plastic pallet; 棧板; 托盤
+pallet_steel_galvanized	鍍鋅鋼棧板	steel pallet; 鐵棧板; 棧板
+pallet_wood_recycled	回收木棧板	wood pallet; 木棧板; 棧板
+pallet_wood_wing	翼型木棧板	wing pallet; 木棧板; 棧板
+paper_roll	紙捲	paper roll; 捲筒紙; 紙
+paper_stack	一疊紙	paper stack; 紙張; 文件
+paperbag	紙袋	paper bag; 購物紙袋
+personal_clutchBag_chainStrap	鏈條手拿包	clutch bag; 手拿包; 包包
+personal_duffelBag	旅行袋	duffel bag; 行李袋; 包包
+personal_shoppingBag_plastic	塑膠購物袋	plastic shopping bag; 塑膠袋
+personal_toteBag	托特包	tote bag; 帆布袋; 包包
+pipe_plastic_black	黑色塑膠管	plastic pipe; PVC管; 水管
+pipe_plastic_gray	灰色塑膠管	plastic pipe; PVC管; 水管
+powerTool_cutting_tool	切割機	cutting tool; 砂輪切割機; 電動工具
+powerTool_drill	電鑽	drill; 電動起子; 電動工具
+powerTool_grinder	砂輪機	angle grinder; 研磨機; 電動工具
+powerTool_heatGun_cordless	無線熱風槍	cordless heat gun; 熱風槍; 電動工具
+powerTool_heatGun_electric	插電熱風槍	heat gun; 熱風槍; 電動工具
+powerTool_impact_wrench	衝擊扳手	impact wrench; 電動扳手; 氣動扳手
+powerTool_saw_bodyAir	氣動鋸	air body saw; 氣動切割鋸; 電動工具
+powerTool_saw_reciprocating	軍刀鋸	reciprocating saw; 往復鋸; 電動工具
+powerTool_welding_station	焊接機	welding machine; 電焊機; 焊機
+power_battery_9v	9V 電池	9V battery; 方形電池; 電池
+power_battery_9v_case	9V 電池盒	9V battery case; 電池盒; 電池
+ppe_eyeProtection_goggles	護目鏡	safety goggles; 防護眼鏡; 護目
+ppe_eyeProtection_safetyGlasses	安全眼鏡	safety glasses; 護目鏡; 防護眼鏡
+ppe_faceProtection_faceShield	防護面罩	face shield; 面罩; 防護
+ppe_gloves_chemical	防化手套	chemical gloves; 耐酸鹼手套; 手套
+ppe_gloves_cloth	棉紗手套	cloth gloves; 工作手套; 手套
+ppe_gloves_leather	皮手套	leather gloves; 工作手套; 手套
+ppe_gloves_lightDuty	輕型工作手套	work gloves; 手套
+ppe_hearingProtection_earMuffs	耳罩	ear muffs; 防噪耳罩; 聽力保護
+ppe_hearingProtection_earPlugs	耳塞	ear plugs; 防噪耳塞; 聽力保護
+ppe_helmet_hardHat	安全帽	hard hat; 工地帽; 安全帽
+ppe_helmet_hardHat_faceShield	附面罩安全帽	hard hat with face shield; 安全帽; 面罩
+ppe_respirator_halfMask	半面式防毒面具	half mask respirator; 防毒面具; 口罩
+primitives_block	方塊	block; 積木; 基本形狀
+primitives_block_blue	藍色方塊	blue block; 積木; 基本形狀
+primitives_block_green	綠色方塊	green block; 積木; 基本形狀
+primitives_block_red	紅色方塊	red block; 積木; 基本形狀
+primitives_block_wood	木方塊	wood block; 積木; 基本形狀
+primitives_block_yellow	黃色方塊	yellow block; 積木; 基本形狀
+primitives_brick_foam	泡棉磚	foam brick; 泡棉; 基本形狀
+primitives_cube_nvidia	NVIDIA 方塊	NVIDIA cube; 方塊; 基本形狀
+prop_cleaning_barSoap	肥皂	bar soap; 香皂
+purifier_clothes	衣物清淨機	clothes purifier; 蒸氣衣櫥; 除菌機
+rack	貨架	rack; shelving; 倉儲架
+rack_bulk_storage	大型倉儲貨架	bulk storage rack; 重型貨架; 倉儲架
+rack_composition	貨架組	rack set; 貨架; 倉儲架
+rack_h3m	3米貨架	3m rack; 貨架; 倉儲架
+rack_large_empty	大型空貨架	empty rack; 貨架; 倉儲架
+rack_long_empty	長型空貨架	long rack; 貨架; 倉儲架
+rail_corner	護欄轉角	guard rail corner; 護欄; 欄杆
+rail_guard	護欄	guard rail; 防撞欄; 欄杆
+ramp_long	長斜坡板	ramp; 斜坡; 坡道
+refrigerator	冰箱	refrigerator; fridge; 電冰箱
+robot_surgical	手術機器人	surgical robot; 達文西; 機械手臂
+robotics_small_bot	小型機器人	small robot; 機器人; robot
+safetyBoard_hseInformation	工安資訊看板	safety board; 工安看板; 公告欄
+safety_eyewashStation_combo_shower	洗眼沖身器	eyewash shower; 緊急沖淋; 洗眼器
+safety_eyewashStation_stand_selfContained	獨立式洗眼器	eyewash station; 洗眼器; 緊急洗眼
+safety_firstAidCabinet_wallMounted	壁掛急救櫃	first aid cabinet; 急救箱; 醫藥箱
+safety_firstAidKit_box_plastic	塑膠急救箱	first aid box; 急救箱; 醫藥箱
+safety_firstAidKit_case_plastic	塑膠急救盒	first aid case; 急救箱; 醫藥箱
+safety_firstAidKit_case_soft	軟殼急救包	soft first aid kit; 急救包; 醫藥包
+safety_firstAidKit_pouch_tactical	戰術急救包	tactical first aid pouch; IFAK; 急救包
+safety_mobileShutoff	移動式緊急開關	mobile shutoff; 緊急停止; 開關
+safety_msdsBinder_portable	攜帶式 SDS 資料夾	MSDS binder; 安全資料表; 資料夾
+safety_msdsBinder_wallMounted	壁掛 SDS 資料架	MSDS station; 安全資料表; 資料架
+sanitary_sink_wallMounted	壁掛洗手台	wall sink; 洗手台; 面盆
+sanitary_toilet_wallMounted	壁掛馬桶	wall toilet; 馬桶; 廁所
+sanitary_urinal_wallMounted	壁掛小便斗	urinal; 小便斗; 廁所
+scaffold_rolling_steel	移動式鋼製鷹架	rolling scaffold; 施工架; 鷹架
+screen_hospital	病床屏風	hospital screen; 隔簾; 屏風
+screw_high_res	高精度螺絲	screw; 螺絲; 螺釘
+security_terminal	門禁終端機	security terminal; 門禁機; 刷卡機
+serviceTool_ac_recharge_recovery_machine	冷媒回收充填機	AC recovery machine; 冷媒機; 冷氣保養
+serviceTool_brakeCaliper_pistonWindBackKit	卡鉗活塞回推工具組	piston wind back tool; 卡鉗工具; 煞車工具
+serviceTool_brake_lathe	碟盤車床	brake lathe; 碟盤研磨機; 煞車工具
+serviceTool_camera_inspection	內視鏡攝影機	inspection camera; borescope; 內視鏡
+serviceTool_camera_inspectionKit	內視鏡攝影機組	inspection camera kit; borescope; 內視鏡
+serviceTool_compressor_valveSpring	氣門彈簧壓縮器	valve spring compressor; 汽門彈簧工具; 引擎工具
+serviceTool_dispensing_system	油品分配系統	fluid dispensing system; 加油機; 油品設備
+serviceTool_drainCart_oilPump	廢油收集車（抽油）	oil drain cart; 廢油車; 換油設備
+serviceTool_drainPan_oilRolling	移動式接油盆	rolling oil drain pan; 接油盆; 換油設備
+serviceTool_engine_crane	引擎吊車	engine crane; 吊車; 吊引擎
+serviceTool_engine_hoist	引擎吊架	engine hoist; 吊車; 吊引擎
+serviceTool_engine_stand	引擎翻轉架	engine stand; 引擎架; 維修架
+serviceTool_extractor	抽油機	fluid extractor; 抽油機; 換油設備
+serviceTool_extractor_fluidManual	手動抽油機	manual fluid extractor; 抽油器; 換油設備
+serviceTool_extractor_fluidPneumatic	氣動抽油機	pneumatic extractor; 抽油機; 換油設備
+serviceTool_fluid_pump	油品泵	fluid pump; 油幫浦; 加油泵
+serviceTool_funnel_flexibleSpout	軟管漏斗	flexible funnel; 漏斗; 加油漏斗
+serviceTool_gauge_pressureDigitalRemote	數位遠端壓力錶	digital pressure gauge; 壓力錶; 量測
+serviceTool_gauge_tirePressureDial	指針式胎壓錶	tire pressure gauge; 胎壓計; 胎壓錶
+serviceTool_greaseGun_lever	手壓式黃油槍	grease gun; 黃油槍; 打油槍
+serviceTool_inflator	打氣機	tire inflator; 充氣機; 打氣槍
+serviceTool_line_disconnectKit	油管快拆工具組	line disconnect tool; 快拆工具; 油管工具
+serviceTool_oil_pan	接油盆	oil drain pan; 接油盤; 換油
+serviceTool_pliers_oilFilter	機油濾芯鉗	oil filter pliers; 機油芯扳手; 鉗子
+serviceTool_puller_bearingSeparator	軸承分離器	bearing separator; 拔輪器; 拉拔器
+serviceTool_pump_fluidTransferManual	手動油品輸送泵	hand transfer pump; 手搖油泵; 抽油
+serviceTool_refrigerant_leak_detector	冷媒測漏器	refrigerant leak detector; 冷媒偵測; 冷氣工具
+serviceTool_scanner_diagnosticTablet	診斷平板	diagnostic tablet; 診斷電腦; 解碼器
+serviceTool_separator_ballJointClamp	球頭分離器	ball joint separator; 球頭拔除器; 懸吊工具
+serviceTool_sprayGunHolder_wallRack	壁掛噴槍架	spray gun rack; 噴槍架; 噴漆
+serviceTool_sprayGunStand_benchMount	桌上噴槍架	spray gun stand; 噴槍架; 噴漆
+serviceTool_sprayGunStand_floorRack	落地噴槍架	spray gun floor rack; 噴槍架; 噴漆
+serviceTool_sprayGun_gravityFeed	上壺噴槍	gravity spray gun; 噴漆槍; 噴槍
+serviceTool_sprayGun_siphonFeed	下壺噴槍	siphon spray gun; 噴漆槍; 噴槍
+serviceTool_tester_fuelPressureKit	汽油壓力測試組	fuel pressure tester; 油壓錶; 測試工具
+serviceTool_tester_pressureDualGauge	雙錶壓力測試器	dual gauge tester; 冷媒錶; 壓力錶
+serviceTool_used_filter_crusher	廢濾芯壓扁機	filter crusher; 濾芯壓縮機; 回收
+serviceTool_vacuum_cleaner	吸塵器	vacuum cleaner; 乾濕兩用吸塵器; 吸塵機
+serviceTool_waste_oil_tank	廢油桶	waste oil tank; 廢油回收桶; 換油
+serviceTool_wrench_hoseFitting	油管扳手	flare nut wrench; 油管扳手; 扳手
+set_office_main	辦公室場景組	office set; 辦公室; 場景
+shelve_steel_heavyDuty	重型鐵架	heavy duty steel shelf; 鐵架; 置物架
+sign_floor_movable	移動式地面告示牌	floor sign; 立牌; 告示牌
+sign_hospital_board	醫院告示板	hospital sign; 指示牌; 告示板
+sign_hospital_doNotEnter	醫院禁止進入標示	do not enter sign; 禁止進入; 標示牌
+sign_hospital_sidewall	醫院側牆標示	wall sign; 指示牌; 標示牌
+sign_warning	警告標示	warning sign; 警示牌; 標示牌
+sign_wetFloor	小心地滑告示牌	wet floor sign; 地滑警示; 告示牌
+signage_caution_hearingProtection	注意：佩戴耳罩標示	hearing protection sign; 安全標示; 工安標誌
+signage_caution_movingParts	注意：運轉機件標示	moving parts sign; 安全標示; 工安標誌
+signage_caution_ppeRequired	注意：穿戴防護具標示	PPE required sign; 安全標示; 工安標誌
+signage_caution_slipperyFloor	注意：地面濕滑標示	slippery floor sign; 安全標示; 小心地滑
+signage_danger_electricalRoom	危險：電氣室標示	electrical room sign; 危險標示; 工安標誌
+signage_danger_flammableMaterials	危險：易燃物標示	flammable sign; 危險標示; 工安標誌
+signage_danger_highVoltage	危險：高壓電標示	high voltage sign; 危險標示; 高壓危險
+signage_danger_noSmoking	危險：禁止吸菸標示	no smoking sign; 禁菸標誌; 危險標示
+signage_fireExtinguisher_marker_wall	滅火器位置標示	fire extinguisher sign; 消防標示; 滅火器
+signage_notice_eyeWashStation	洗眼器位置標示	eyewash sign; 安全標示; 洗眼器
+signage_notice_firstAidKit	急救箱位置標示	first aid sign; 安全標示; 急救箱
+signage_notice_general	一般公告標示	notice sign; 公告; 標示牌
+socket	插座	socket; outlet; 電源插座
+sofa_visitor	訪客沙發	visitor sofa; 候診椅; 沙發
+stationary_pastel_blue	粉彩筆（藍）	pastel; 粉彩; 文具
+stationary_pastel_mint	粉彩筆（薄荷綠）	pastel; 粉彩; 文具
+stationary_pastel_red	粉彩筆（紅）	pastel; 粉彩; 文具
+stationary_pastel_violet	粉彩筆（紫）	pastel; 粉彩; 文具
+stationary_pastel_yellow	粉彩筆（黃）	pastel; 粉彩; 文具
+stationery_chalk_stick	粉筆	chalk; 粉筆; 文具
+stationery_magnet_black	磁鐵（黑）	magnet; 白板磁鐵; 文具
+stationery_magnet_blue	磁鐵（藍）	magnet; 白板磁鐵; 文具
+stationery_magnet_green	磁鐵（綠）	magnet; 白板磁鐵; 文具
+stationery_magnet_red	磁鐵（紅）	magnet; 白板磁鐵; 文具
+stationery_marker_alcohol_box	酒精麥克筆盒	alcohol marker set; 麥克筆; 文具
+stationery_marker_alcohol_burntSienna	酒精麥克筆（赭紅）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_chromeOrange	酒精麥克筆（鉻橘）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_lemonYellow	酒精麥克筆（檸檬黃）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_pink	酒精麥克筆（粉紅）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_prussianBlue	酒精麥克筆（普魯士藍）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_ultramarine	酒精麥克筆（群青）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_vermilion	酒精麥克筆（朱紅）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_violet	酒精麥克筆（紫）	alcohol marker; 麥克筆; 文具
+stationery_marker_alcohol_yellowGreen	酒精麥克筆（黃綠）	alcohol marker; 麥克筆; 文具
+stationery_marker_large	粗麥克筆	marker; 白板筆; 麥克筆
+stationery_marker_thin_blue	細麥克筆（藍）	fine marker; 簽字筆; 麥克筆
+stationery_marker_thin_green	細麥克筆（綠）	fine marker; 簽字筆; 麥克筆
+stationery_marker_thin_peach	細麥克筆（蜜桃）	fine marker; 簽字筆; 麥克筆
+stationery_marker_thin_pink	細麥克筆（粉紅）	fine marker; 簽字筆; 麥克筆
+stationery_notePad_leather	皮革記事本	leather notepad; 筆記本; 手帳
+stationery_notePad_leatherOpen	皮革記事本（開）	open leather notepad; 筆記本; 手帳
+stationery_pen_metal	金屬筆	metal pen; 原子筆; 筆
+stationery_pen_plastic	塑膠筆	plastic pen; 原子筆; 筆
+stationery_pen_regular	原子筆	ballpoint pen; 筆
+stationery_pencil_watercolor_azure	水彩色鉛筆（天藍）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_black	水彩色鉛筆（黑）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_burntSienna	水彩色鉛筆（赭紅）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_grassGreen	水彩色鉛筆（草綠）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_lushGreen	水彩色鉛筆（翠綠）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_orange	水彩色鉛筆（橘）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_plum	水彩色鉛筆（梅紫）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_red	水彩色鉛筆（紅）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_softPeach	水彩色鉛筆（淺桃）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_trueBlue	水彩色鉛筆（正藍）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_white	水彩色鉛筆（白）	watercolor pencil; 色鉛筆; 文具
+stationery_pencil_watercolor_yellow	水彩色鉛筆（黃）	watercolor pencil; 色鉛筆; 文具
+stationery_pin_black	圖釘（黑）	push pin; 圖釘; 文具
+stationery_pin_blue	圖釘（藍）	push pin; 圖釘; 文具
+stationery_pin_green	圖釘（綠）	push pin; 圖釘; 文具
+stationery_pin_red	圖釘（紅）	push pin; 圖釘; 文具
+stationery_scissors_metal	金屬剪刀	scissors; 剪刀; 文具
+stationery_tacks_cork	軟木板圖釘	thumb tacks; 圖釘; 軟木塞板
+steeringSystem_power_steering_pump	動力方向機泵	power steering pump; 方向機幫浦; 轉向
+steeringSystem_steering_gearbox	方向機	steering gearbox; 轉向機; 轉向
+steeringSystem_steering_wheel	方向盤	steering wheel; 駕駛盤; 轉向
+steering_rack_boot	方向機防塵套	rack boot; 防塵套; 轉向
+steering_tieRod_inner	內拉桿	inner tie rod; 方向機拉桿; 轉向
+steering_tieRod_outer	外拉桿	outer tie rod; 和尚頭; 轉向
+stethoscope_electronic	電子聽診器	electronic stethoscope; 聽診器; 醫療器材
+stool_mobile_padded_vinyl	移動式軟墊圓凳	rolling stool; 圓凳; 醫師椅
+storageSystem_rack_heavyDuty	重型儲物架	heavy duty rack; 貨架; 倉儲架
+storage_basket_fruitHanger	水果吊籃	hanging fruit basket; 吊籃; 水果籃
+storage_basket_plastic	塑膠籃	plastic basket; 收納籃; 籃子
+storage_basket_plastic_mini	小塑膠籃	mini basket; 收納籃; 籃子
+storage_basket_willow	柳編籃	willow basket; 藤籃; 籃子
+storage_bin_bamboo	竹編收納籃	bamboo bin; 竹籃; 收納籃
+storage_box	收納箱	storage box; 收納盒; 箱子
+storage_crate_plasticBlack	黑色塑膠收納箱	plastic crate; 收納箱; 周轉箱
+storage_crate_plasticBlue	藍色塑膠收納箱	plastic crate; 收納箱; 周轉箱
+storage_crate_plasticRed	紅色塑膠收納箱	plastic crate; 收納箱; 周轉箱
+storage_crate_wooden	木箱	wooden crate; 木條箱; 箱子
+storage_locker_double_bench	雙門置物櫃（附椅）	locker with bench; 置物櫃; 更衣櫃
+storage_shelf_basic	簡易層架	shelf; 置物架; 層架
+storage_tire_rack	輪胎架	tire rack; 輪胎儲存架; 貨架
+storage_toolbox_carry_hardCase	手提硬殼工具箱	carry toolbox; 工具箱; 硬殼箱
+storage_toolbox_foldout_hardCase	展開式硬殼工具箱	foldout toolbox; 工具箱; 硬殼箱
+storage_toolbox_standard_hardCase	標準硬殼工具箱	toolbox; 工具箱; 硬殼箱
+structure_beam	樑	beam; 鋼樑; 結構
+structure_beam_center	樑（中段）	beam; 鋼樑; 結構
+structure_beam_mount	樑座	beam mount; 鋼樑; 結構
+structure_beam_wallMount	壁掛樑座	beam wall mount; 鋼樑; 結構
+structure_ceiling	天花板	ceiling; 天花; 結構
+structure_wall_column	柱子	column; 牆柱; 結構
+structure_wall_corner	牆角	wall corner; 牆面; 結構
+structure_wall_entrance	入口牆	entrance wall; 牆面; 門口
+structure_wall_straight	直牆	straight wall; 牆面; 結構
+supply_beam_system	醫療吊臂系統	medical supply beam; 供應樑; 醫療設備
+suspension_coilover_front_remoteReservoir	前避震器（外掛油壺）	coilover; 避震器; 懸吊
+suspension_coilover_rear	後避震器	rear coilover; 避震器; 懸吊
+suspension_controlArm_upper	上控制臂	upper control arm; 上三角架; 懸吊
+suspension_control_arm_link_left	控制臂連桿（左）	control arm link; 連桿; 懸吊
+suspension_control_arm_link_right	控制臂連桿（右）	control arm link; 連桿; 懸吊
+suspension_control_arm_lower_left	下控制臂（左）	lower control arm; 下三角架; 懸吊
+suspension_control_arm_lower_right	下控制臂（右）	lower control arm; 下三角架; 懸吊
+suspension_control_arm_rearward_left	後控制臂（左）	rear control arm; 控制臂; 懸吊
+suspension_control_arm_rearward_right	後控制臂（右）	rear control arm; 控制臂; 懸吊
+suspension_control_arm_upper_left	上控制臂（左）	upper control arm; 上三角架; 懸吊
+suspension_control_arm_upper_right	上控制臂（右）	upper control arm; 上三角架; 懸吊
+suspension_endLink_adjustable	可調式平衡桿連桿	adjustable end link; 防傾桿連桿; 懸吊
+suspension_shock_absorber	避震器	shock absorber; 減震器; 懸吊
+suspension_stabilizerLink_front	前平衡桿連桿	stabilizer link; 防傾桿連桿; 懸吊
+suspension_strut_assembly	避震器總成	strut assembly; 避震器; 懸吊
+suspension_topMount_camperPlate	避震器上座（外傾角調整）	top mount; camber plate; 懸吊
+suspension_wheelHubABS_assembly	輪轂軸承總成（ABS）	wheel hub; 輪轂; 懸吊
+syringe_insulin	胰島素注射器	insulin syringe; 針筒; 注射器
+table_deluxe_packing	豪華包裝桌	packing table; 包裝台; 工作桌
+table_metal	金屬桌	metal table; 鐵桌; 桌子
+table_metal_stainless	不鏽鋼桌	stainless table; 工作台; 桌子
+table_packing_heavyduty	重型包裝桌	heavy packing table; 包裝台; 工作桌
+tape_clear	透明膠帶	clear tape; 膠帶
+tape_dispenser	膠帶台	tape dispenser; 膠帶座
+tape_safety_white	白色地板標線膠帶	white floor tape; 地標膠帶; 警示膠帶
+tape_safety_white_2m10cm	白色地板標線膠帶 2m×10cm	floor marking tape; 地標膠帶; 警示膠帶
+tape_safety_white_8m10cm	白色地板標線膠帶 8m×10cm	floor marking tape; 地標膠帶; 警示膠帶
+tape_safety_yellow_10m10cm	黃色地板標線膠帶 10m×10cm	yellow floor tape; 地標膠帶; 警示膠帶
+tape_safety_yellow_12m10cm	黃色地板標線膠帶 12m×10cm	yellow floor tape; 地標膠帶; 警示膠帶
+tape_safety_yellow_2m5cm	黃色地板標線膠帶 2m×5cm	yellow floor tape; 地標膠帶; 警示膠帶
+tape_safety_yellow_4m10cm	黃色地板標線膠帶 4m×10cm	yellow floor tape; 地標膠帶; 警示膠帶
+tape_safety_yellow_4m5cm	黃色地板標線膠帶 4m×5cm	yellow floor tape; 地標膠帶; 警示膠帶
+tape_safety_yellow_black_10m10cm	黃黑警示膠帶 10m×10cm	hazard tape; 斑馬線膠帶; 警示膠帶
+tape_safety_yellow_black_12m15cm	黃黑警示膠帶 12m×15cm	hazard tape; 斑馬線膠帶; 警示膠帶
+tape_safety_yellow_black_4m15cm	黃黑警示膠帶 4m×15cm	hazard tape; 斑馬線膠帶; 警示膠帶
+tape_safety_yellow_black_8m15cm	黃黑警示膠帶 8m×15cm	hazard tape; 斑馬線膠帶; 警示膠帶
+tape_transportRack	膠帶運輸架	tape rack; 膠帶架; 置物架
+testingTool_advanced_code_reader	進階故障碼讀取器	code reader; 解碼器; OBD
+testingTool_alignment_machine	四輪定位機	wheel alignment machine; 定位機; 檢測設備
+testingTool_battery_analyzer	電瓶檢測器	battery analyzer; 電瓶測試器; 檢測
+testingTool_brake_dynamometer	煞車測試台	brake dynamometer; 煞車檢測; 檢測設備
+testingTool_brake_test_benches	煞車測試台	brake test bench; 煞車檢測; 檢測設備
+testingTool_brake_testing_station	煞車檢測站	brake testing station; 煞車檢測; 檢測設備
+testingTool_emission_tester	排氣分析儀	emission tester; 廢氣檢測; 排氣檢測
+testingTool_multimeter	三用電錶	multimeter; 萬用表; 電錶
+testingTool_multimeter_clamp	勾表	clamp meter; 鉤錶; 電流錶
+testingTool_multimeter_digital	數位三用電錶	digital multimeter; 萬用表; 電錶
+testingTool_obdII_scanner	OBD-II 診斷器	OBD2 scanner; 解碼器; 診斷
+testingTool_oscilloscope	示波器	oscilloscope; 電子量測; 儀器
+testingTool_wheel_alignment_lift_main	四輪定位舉升機	alignment lift; 定位機; 舉升機
+testingTool_wheel_balancing_machine	輪胎平衡機	wheel balancer; 動平衡機; 輪胎設備
+textileDecor_doormat	腳踏墊	doormat; 門墊; 地墊
+textileDecor_fabric_taiwanese	台式花布	Taiwanese floral fabric; 客家花布; 布料
+textileDecor_lace_topCover	蕾絲蓋布	lace cover; 蕾絲; 桌巾
+textileDecor_rug	地毯	rug; carpet; 地墊
+textileDecor_rug_dark	深色地毯	dark rug; 地毯; 地墊
+tiltTruck_gray	灰色傾卸推車	tilt truck; 垃圾推車; 傾倒車
+tiltTruck_red	紅色傾卸推車	tilt truck; 垃圾推車; 傾倒車
+tireTool_bead_breaker	胎唇分離器	bead breaker; 拆胎器; 輪胎工具
+tireTool_tire_changer	拆胎機	tire changer; 扒胎機; 輪胎設備
+tool_clamp	夾具	clamp; 夾鉗; F夾
+tool_cutting_hobbyknife	筆刀	hobby knife; 雕刻刀; 美工刀
+tool_hammer	鐵鎚	hammer; 槌子
+tool_pliers	鉗子	pliers; 老虎鉗
+tool_power_surgical	手術動力工具	surgical power tool; 骨鋸; 手術器械
+tool_tape_duct	布膠帶	duct tape; 大力膠帶; 膠帶
+tools_clamp_extraLarge	特大夾具	extra large clamp; 夾鉗; 木工夾
+tools_clamp_large	大夾具	large clamp; 夾鉗; 木工夾
+tools_dieselCan	柴油桶	diesel can; 油桶; 汽油桶
+tools_fireExtinguisher_CO2	二氧化碳滅火器	CO2 extinguisher; 滅火器; 消防
+tools_fireExtinguisher_powder	乾粉滅火器	powder extinguisher; 滅火器; 消防
+tools_fuelCan	汽油桶	fuel can; 油桶; 汽油桶
+tools_jerryCan	軍用油桶	jerry can; 油桶; 汽油桶
+tools_lawnEdger	草坪修邊機	lawn edger; 割草機; 園藝工具
+tools_scissors	剪刀	scissors; 剪子
+toy_marble	彈珠	marble; 玻璃珠; 玩具
+toys_rubiksCube	魔術方塊	Rubik's cube; 魔方; 玩具
+trash	垃圾	trash; 廢棄物; 垃圾堆
+trashCan_domed_blue	藍色圓頂垃圾桶	domed trash can; 垃圾桶
+trashCan_fireResistant	防火垃圾桶	fire resistant trash can; 垃圾桶; 防火
+trashCan_office_beige	米色辦公垃圾桶	office trash can; 垃圾桶
+trashCan_office_black	黑色辦公垃圾桶	office trash can; 垃圾桶
+trashCan_office_gray	灰色辦公垃圾桶	office trash can; 垃圾桶
+trashCan_safety_black	黑色安全垃圾桶	safety trash can; 垃圾桶
+trashCan_thin_gray	灰色細長垃圾桶	slim trash can; 垃圾桶
+trashCan_wheeled_black	黑色附輪垃圾桶	wheelie bin; 垃圾桶; 子母車
+trashCan_wheeled_green	綠色附輪垃圾桶	wheelie bin; 垃圾桶; 子母車
+tray_sterilization_instrument	器械滅菌盤	sterilization tray; 器械盤; 手術器械
+trolley_cleaning	清潔推車	cleaning trolley; 清潔車; 推車
+trolley_emergency	急救推車	crash cart; 急救車; 推車
+trolley_wheelBase	推車底座	trolley base; 推車; 輪座
+ultrasound	超音波機	ultrasound machine; 超音波; 醫療設備
+utensil_breadBasket	麵包籃	bread basket; 籃子; 麵包
+utensil_can_tinAgedOpen	舊開口鐵罐	old tin can; 鐵罐; 罐頭
+utensil_canopener	開罐器	can opener; 開罐刀; 廚具
+utensil_cellarView	酒窖擺設	cellar display; 酒窖; 擺設
+utensil_cheeseBoard_wooden	木製起司板	cheese board; 起司盤; 砧板
+utensil_chopstickHolder_bamboo	竹製筷架	chopstick rest; 筷架; 筷筒
+utensil_chopstickHolder_bambooSet	竹製筷架組	chopstick holder set; 筷筒; 筷架
+utensil_condiment_dispenser_ceramic	陶瓷調味罐	ceramic condiment jar; 調味罐; 醬料罐
+utensil_condiment_dispenser_salt	鹽罐	salt dispenser; 鹽; 調味罐
+utensil_condiment_dispenser_set	調味罐組	condiment set; 調味罐; 醬料罐
+utensil_cuttingBoard_plastic	塑膠砧板	plastic cutting board; 砧板; 切菜板
+utensil_cuttingBoard_wooden	木砧板	wooden cutting board; 砧板; 切菜板
+utensil_cuttingboard_wooden	木砧板	wooden cutting board; 砧板; 切菜板
+utensil_dishDrainer_metal	金屬碗盤瀝水架	dish drainer; 碗架; 瀝水架
+utensil_dishrack_wooden	木製碗盤架	wooden dish rack; 碗架; 瀝水架
+utensil_eggSlicer	切蛋器	egg slicer; 廚具
+utensil_fork_wooden	木叉	wooden fork; 叉子; 餐具
+utensil_garlicPress	壓蒜器	garlic press; 搗蒜器; 廚具
+utensil_gaslighter	點火槍	gas lighter; 打火機; 點火器
+utensil_jar_large	大罐子	large jar; 罐子; 收納罐
+utensil_jar_small	小罐子	small jar; 罐子; 收納罐
+utensil_kitchenTimer	廚房計時器	kitchen timer; 計時器
+utensil_knifeHolder_metalWall	壁掛磁吸刀架	magnetic knife holder; 刀架; 廚具
+utensil_knifeSharpener	磨刀器	knife sharpener; 磨刀石; 廚具
+utensil_knife_carving	切肉刀	carving knife; 刀; 菜刀
+utensil_knife_cleaver	剁刀	cleaver; 中式菜刀; 刀
+utensil_knife_fishScaler	刮鱗器	fish scaler; 刮魚鱗; 刀
+utensil_knife_large	大刀	large knife; 菜刀; 刀
+utensil_knife_long	長刀	long knife; 刀
+utensil_knife_saw	鋸齒刀	serrated knife; 麵包刀; 刀
+utensil_knife_scissors	廚房剪刀	kitchen scissors; 剪刀; 廚具
+utensil_knife_set	刀具組	knife set; 刀; 廚具
+utensil_knife_small	小刀	paring knife; 水果刀; 刀
+utensil_knife_stand	刀座	knife block; 刀架; 廚具
+utensil_ladle_stainlessSteel	不鏽鋼湯杓	stainless ladle; 湯杓; 勺子
+utensil_ladle_wooden	木湯杓	wooden ladle; 湯杓; 勺子
+utensil_measuringCup_glass	玻璃量杯	measuring cup; 量杯; 烘焙
+utensil_mold_mooncakeOld	舊月餅模	mooncake mold; 糕餅模; 粿模
+utensil_netBasket_plastic	塑膠網籃	plastic net basket; 洗菜籃; 籃子
+utensil_organizer_metal	金屬收納架	metal organizer; 收納架; 廚具
+utensil_potHeatProtection_metal	金屬隔熱墊	metal trivet; 鍋墊; 隔熱墊
+utensil_potHeatProtection_wooden	木製隔熱墊	wooden trivet; 鍋墊; 隔熱墊
+utensil_rack_wooden	木架	wooden rack; 置物架; 廚具
+utensil_riceSpatula_plastic	塑膠飯匙	rice paddle; 飯杓; 飯匙
+utensil_rollingPin_wooden	木製擀麵棍	rolling pin; 擀麵棍; 烘焙
+utensil_sauceDispenser_plasticDirty	髒塑膠醬料瓶	sauce bottle; 醬料瓶; 擠壓瓶
+utensil_servingBoard_wooden	木製餐板	serving board; 木盤; 砧板
+utensil_servingTray_plastic	塑膠托盤	serving tray; 托盤; 餐盤
+utensil_servingTray_wooden	木托盤	wooden tray; 托盤; 餐盤
+utensil_set_wooden	木製廚具組	wooden utensil set; 廚具; 鍋鏟
+utensil_skimmer_perforated	漏杓	skimmer; 撈杓; 漏勺
+utensil_skimmer_spiderVintage	復古網杓	spider strainer; 撈網; 漏勺
+utensil_skimmer_stainlessSteel	不鏽鋼漏杓	stainless skimmer; 撈杓; 漏勺
+utensil_skimmer_wire	鐵絲網杓	wire skimmer; 撈網; 漏勺
+utensil_spatula_silicone	矽膠刮刀	silicone spatula; 刮刀; 烘焙
+utensil_spatula_slotted_wooden	木製有孔鍋鏟	slotted spatula; 鍋鏟; 煎鏟
+utensil_spatula_wooden	木鍋鏟	wooden spatula; 鍋鏟; 煎鏟
+utensil_spoon_forked_wooden	木製叉匙	wooden spork; 叉匙; 木匙
+utensil_spoon_serving	公杓	serving spoon; 大湯匙; 湯匙
+utensil_spoon_servingStainlessSteel	不鏽鋼公杓	stainless serving spoon; 大湯匙; 湯匙
+utensil_spoon_slotted	漏匙	slotted spoon; 漏勺; 湯匙
+utensil_spoon_slotted_wooden	木製漏匙	wooden slotted spoon; 漏勺; 湯匙
+utensil_spoon_wooden	木湯匙	wooden spoon; 木匙; 湯匙
+utensil_stand_ceramic	陶瓷餐具筒	ceramic utensil holder; 筷筒; 餐具架
+utensil_stand_stailnessSteel	不鏽鋼餐具筒	stainless utensil holder; 筷筒; 餐具架
+utensil_stand_stainlessSteel	不鏽鋼餐具筒	stainless utensil holder; 筷筒; 餐具架
+utensil_strainer_stainlessteel	不鏽鋼濾網	strainer; 篩網; 濾網
+utensil_tin_taiwaneseCrackers	台式餅乾鐵盒	cookie tin; 餅乾盒; 鐵盒
+utensil_tin_taiwaneseOld	台式舊鐵盒	old tin box; 鐵盒; 收納盒
+utensil_tin_vintage_sugar	復古糖罐鐵盒	vintage sugar tin; 糖罐; 鐵盒
+utensils_scissors	剪刀	scissors; 剪子
+vehicleSupport_axle_differential_stand	車軸差速器架	axle stand; 差速器架; 維修架
+vehicleSupport_floor_jack	臥式千斤頂	floor jack; 千斤頂; 頂車機
+vehicleSupport_frame_straightening_crane	車架校正吊臂	frame straightening crane; 鈑金校正; 拉塔
+vehicleSupport_frame_straightening_machine	車架校正機	frame machine; 大樑校正台; 鈑金
+vehicleSupport_hydraulic_rolling_platform	油壓移動平台	hydraulic platform; 升降台; 移動平台
+vehicleSupport_jack_bottleHydraulic	立式油壓千斤頂	bottle jack; 千斤頂; 油壓頂
+vehicleSupport_jack_stand	頂車架	jack stand; 安全架; 馬椅
+vehicleSupport_portable_lift	移動式舉升機	portable lift; 舉升機; 頂車機
+vehicleSupport_rolling_dolly	移車器	wheel dolly; 移車板; 推車
+vehicleSupport_scissor_lift	剪式舉升機	scissor lift; 舉升機; 頂車機
+vehicleSupport_transmission_jack	變速箱千斤頂	transmission jack; 千斤頂; 變速箱架
+vehicleSupport_wheel_chock	輪擋	wheel chock; 車輪止滑器; 輪檔
+vehicle_bicycle_damagedBlue	破舊藍色腳踏車	damaged bicycle; 腳踏車; 自行車
+vehicle_bicycle_damagedBrown	破舊棕色腳踏車	damaged bicycle; 腳踏車; 自行車
+vehicle_bicycle_damagedGreen	破舊綠色腳踏車	damaged bicycle; 腳踏車; 自行車
+vehicle_bicycle_damagedYellow	破舊黃色腳踏車	damaged bicycle; 腳踏車; 自行車
+vehicle_bicycle_green	綠色腳踏車	bicycle; bike; 自行車
+vehicle_bicycle_pink	粉紅腳踏車	bicycle; bike; 自行車
+vehicle_forklift_blue	藍色堆高機	forklift; 叉車; 堆高機
+vehicle_forklift_orange	橘色堆高機	forklift; 叉車; 堆高機
+vehicle_forklift_red	紅色堆高機	forklift; 叉車; 堆高機
+vehicle_scooter_white	白色機車	scooter; 摩托車; 速克達
+vehicle_tricycle_red	紅色三輪車	tricycle; 三輪車; 童車
+ventilation_ceilingFan_hvls	大型工業吊扇	HVLS fan; 工業吊扇; 吊扇
+ventilation_exhaustExtractor_hoseReel	捲盤式排氣抽風機	exhaust extractor reel; 廢氣抽風; 排氣管
+ventilation_exhaustExtractor_portable	移動式排氣抽風機	portable exhaust extractor; 廢氣抽風; 排風機
+warehouse_EF_electricPanel	配電盤	electric panel; 配電箱; 電箱
+warehouse_VentilationFan_wallMounted	壁掛排風扇	wall exhaust fan; 排風扇; 通風
+warehouse_barrel_plastic	塑膠桶	plastic barrel; 大桶; 化學桶
+warehouse_bottleCarrier	瓶子搬運架	bottle carrier; 瓶架; 提籃
+warehouse_bottleCrate	瓶箱	bottle crate; 啤酒箱; 塑膠箱
+warehouse_box_cube	正方紙箱	cube box; 紙箱
+warehouse_cardboardBox_partiallyOpen	半開紙箱	partially open box; 紙箱
+warehouse_cardboardBox_sealed	封箱紙箱	sealed box; 紙箱; 包裹
+warehouse_cargoBag_strapped	綁帶貨物袋	strapped cargo bag; 太空包; 貨物袋
+warehouse_ceilingLamp	倉庫天井燈	high bay light; 天井燈; 燈
+warehouse_chair_office_amf_black	黑色辦公椅	office chair; 椅子
+warehouse_computer_keyboard	鍵盤	keyboard; 電腦鍵盤
+warehouse_container_h20	20呎貨櫃	shipping container; 貨櫃; 集裝箱
+warehouse_conveyorBelt	輸送帶	conveyor belt; 傳送帶; 輸送機
+warehouse_crate	物流箱	crate; 周轉箱; 塑膠箱
+warehouse_crate_blue	藍色物流箱	blue crate; 周轉箱; 塑膠箱
+warehouse_crate_divided	分隔物流箱	divided crate; 周轉箱; 分格箱
+warehouse_crate_yellow	黃色物流箱	yellow crate; 周轉箱; 塑膠箱
+warehouse_dolly	平板推車	dolly; 推車; 搬運車
+warehouse_fireAlarmLight	火警警示燈	fire alarm light; 警報燈; 消防
+warehouse_fireAlarm_wallSwitch	火警手動報警機	fire alarm pull station; 火警按鈕; 消防
+warehouse_fireHoseCabinet_wallMounted	壁掛消防栓箱	fire hose cabinet; 消防栓; 消防
+warehouse_h10m_corner_in	倉庫 10米內角牆	warehouse corner; 倉庫; 建築模組
+warehouse_h10m_straight	倉庫 10米直牆	warehouse wall; 倉庫; 建築模組
+warehouse_h10m_straight_90	倉庫 10米直牆（90度）	warehouse wall; 倉庫; 建築模組
+warehouse_klt_small	小型 KLT 物流箱	KLT bin; 汽車物流箱; 周轉箱
+warehouse_packingTable_heavyDuty	重型包裝桌	packing table; 包裝台; 工作桌
+warehouse_pallet	棧板	pallet; 托盤; 卡板
+warehouse_palletHolder_short	短型棧板架	pallet holder; 棧板架; 貨架
+warehouse_pallet_o3dyn	O3dyn 棧板	pallet; 棧板; 托盤
+warehouse_storageDrum_screwLid	旋蓋儲存桶	screw lid drum; 塑膠桶; 儲桶
+warehouse_wallLight	壁燈	wall light; 燈
+warehouse_wallLight_metalBracket	金屬支架壁燈	wall light bracket; 壁燈; 燈
+washBasin_long	長型洗手槽	long wash basin; 洗手台; 水槽
+wasteManagement_oilyWasteCan_fireSafe	防火油污廢棄桶	oily waste can; 油布桶; 防火垃圾桶
+wasteManagement_oilyWasteCan_metal	金屬油污廢棄桶	oily waste can; 油布桶; 垃圾桶
+wasteManagement_recyclingBin_multiStream	多格分類回收桶	multi-stream recycling bin; 分類回收; 回收桶
+wasteManagement_trashBin_wheeled	附輪垃圾桶	wheeled bin; 垃圾桶; 子母車
+wasteManagement_trashCan_roundPlastic	圓形塑膠垃圾桶	round trash can; 垃圾桶
+waste_recycling_container	回收容器	recycling container; 回收桶; 資源回收
+water_cooler	飲水機	water cooler; 開飲機; 飲水器
+wheelAssembly_tire	輪胎	tire; tyre; 車胎
+wheelAssembly_wheel_rim	輪圈	wheel rim; 鋁圈; 輪框
+wheelChair	輪椅	wheelchair; 醫療用品
+wire_machineGuard	機械防護網	machine guard mesh; 防護網; 鐵網
+wire_securityRoom	保全室鐵網	security cage; 鐵網; 隔間
+workshopSystem_scheduleBoard_service	維修排程看板	service schedule board; 白板; 看板
+workstation_factory	工廠工作站	factory workstation; 工作台; 產線

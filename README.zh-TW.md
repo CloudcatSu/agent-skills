@@ -56,6 +56,7 @@
 - 清單（`data/catalog.csv`）有英文和繁體中文名稱，以及中英文別名，搜「保桿」或「bumper」都找得到。
 - 轉出來的是靜態模型。物理和關節設定只保留在原始 USD 檔裡。
 - 這不是 NVIDIA 的產品。
+- NVIDIA 加了新模型時要重建清單，作法見 [maintenance/simready-assets](maintenance/simready-assets/)（英文）。
 
 ## 授權
 

@@ -56,6 +56,7 @@ Then ask in your own words, for example: "Add all missing songs from this game t
 - The catalogue (`data/catalog.csv`) has English and Traditional Chinese names, and aliases in both languages, so you can search for 保桿 or bumper.
 - Converted files are static models. Physics and joints stay only in the original USD.
 - This is not an NVIDIA product.
+- To rebuild the catalogue when NVIDIA adds models, see [maintenance/simready-assets](maintenance/simready-assets/).
 
 ## License
 
